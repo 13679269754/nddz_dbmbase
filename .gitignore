@@ -4,6 +4,7 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
+*.so
 
 # 日志
 log/
@@ -15,8 +16,21 @@ sql_rollback/*
 report/*
 temp_uploads/*
 
+# 保留目录结构
+!sql_upgrade/.gitkeep
+!sql_rollback/.gitkeep
+!report/.gitkeep
+!temp_uploads/.gitkeep
+
 # 数据库
 web_platform/backend/app.db
+*.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
 # Docker
 *.tar
@@ -27,3 +41,12 @@ web_platform/backend/app.db
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.gitattributes
