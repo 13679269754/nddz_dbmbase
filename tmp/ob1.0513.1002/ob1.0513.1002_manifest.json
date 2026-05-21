@@ -1,0 +1,18 @@
+{
+  "env": "prod",
+  "version": "ob1.0513.1002",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_ob1.0513.1002_20260512/NDDZ_0.0.0_20260512_step1/bili/10.214.104.75/herocenter_t_hero_config.sql"
+  ],
+  "archive_files": [],
+  "rollback_files": [
+    "/root/scripts/sharding_sql/sql_rollback/prod/ob1.0513.1002/NDDZ_prod_ob1.0513.1002_20260512/NDDZ_0.0.0_20260512_step1/bili/10.214.104.75/herocenter_t_hero_config.sql"
+  ],
+  "generated_at": "2026-05-12 14:38:43",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/sql_source/ob1.0513.1002.sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/ob1.0513.1002.sql",
+  "zip_path": "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_ob1.0513.1002_20260512.zip",
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/prod",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/prod/ob1.0513.1002"
+}

@@ -1,0 +1,496 @@
+source_env: self_test
+target_env: self_test2
+mode: all
+db_filters: []
+table_filters: []
+exec: True
+generated_at: 2026-04-20 17:40:17
+source_backup_summary: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/config_backup_all_summary.txt
+target_backup_summary: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/target_backup/self_test2/config_backup_all_summary.txt
+planned_schema_count: 239
+import_success_count: 239
+import_fail_count: 0
+
+plan:
+- acc_manager: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/acc_manager_db.sql targets=['127.0.0.1']
+- activitycenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_00_db.sql targets=['127.0.0.1']
+- activitycenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_01_db.sql targets=['127.0.0.1']
+- activitycenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_02_db.sql targets=['127.0.0.1']
+- activitycenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_03_db.sql targets=['127.0.0.1']
+- activitycenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_04_db.sql targets=['127.0.0.1']
+- activitycenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_05_db.sql targets=['127.0.0.1']
+- activitycenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_06_db.sql targets=['127.0.0.1']
+- activitycenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_07_db.sql targets=['127.0.0.1']
+- activitycenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_08_db.sql targets=['127.0.0.1']
+- activitycenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_09_db.sql targets=['127.0.0.1']
+- activitycenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_10_db.sql targets=['127.0.0.1']
+- activitycenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_11_db.sql targets=['127.0.0.1']
+- activitycenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_12_db.sql targets=['127.0.0.1']
+- activitycenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_13_db.sql targets=['127.0.0.1']
+- activitycenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_14_db.sql targets=['127.0.0.1']
+- activitycenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_15_db.sql targets=['127.0.0.1']
+- apolloconfigdb: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/apolloconfigdb_db.sql targets=['127.0.0.1']
+- apolloportaldb: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/apolloportaldb_db.sql targets=['127.0.0.1']
+- archery: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/archery_db.sql targets=['127.0.0.1']
+- basicservicesdb: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/basicservicesdb_db.sql targets=['127.0.0.1']
+- cas: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/cas_db.sql targets=['127.0.0.1']
+- cas_user: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/cas_user_db.sql targets=['127.0.0.1']
+- commoditycenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_00_db.sql targets=['127.0.0.1']
+- commoditycenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_01_db.sql targets=['127.0.0.1']
+- commoditycenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_02_db.sql targets=['127.0.0.1']
+- commoditycenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_03_db.sql targets=['127.0.0.1']
+- commoditycenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_04_db.sql targets=['127.0.0.1']
+- commoditycenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_05_db.sql targets=['127.0.0.1']
+- commoditycenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_06_db.sql targets=['127.0.0.1']
+- commoditycenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_07_db.sql targets=['127.0.0.1']
+- commoditycenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_08_db.sql targets=['127.0.0.1']
+- commoditycenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_09_db.sql targets=['127.0.0.1']
+- commoditycenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_10_db.sql targets=['127.0.0.1']
+- commoditycenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_11_db.sql targets=['127.0.0.1']
+- commoditycenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_12_db.sql targets=['127.0.0.1']
+- commoditycenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_13_db.sql targets=['127.0.0.1']
+- commoditycenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_14_db.sql targets=['127.0.0.1']
+- commoditycenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_15_db.sql targets=['127.0.0.1']
+- config_platform: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/config_platform_db.sql targets=['127.0.0.1']
+- dec_db: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/dec_db_db.sql targets=['127.0.0.1']
+- herocenter: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/herocenter_db.sql targets=['127.0.0.1']
+- managetool: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/managetool_db.sql targets=['127.0.0.1']
+- marketcenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_00_db.sql targets=['127.0.0.1']
+- marketcenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_01_db.sql targets=['127.0.0.1']
+- marketcenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_02_db.sql targets=['127.0.0.1']
+- marketcenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_03_db.sql targets=['127.0.0.1']
+- marketcenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_04_db.sql targets=['127.0.0.1']
+- marketcenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_05_db.sql targets=['127.0.0.1']
+- marketcenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_06_db.sql targets=['127.0.0.1']
+- marketcenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_07_db.sql targets=['127.0.0.1']
+- marketcenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_08_db.sql targets=['127.0.0.1']
+- marketcenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_09_db.sql targets=['127.0.0.1']
+- marketcenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_10_db.sql targets=['127.0.0.1']
+- marketcenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_11_db.sql targets=['127.0.0.1']
+- marketcenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_12_db.sql targets=['127.0.0.1']
+- marketcenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_13_db.sql targets=['127.0.0.1']
+- marketcenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_14_db.sql targets=['127.0.0.1']
+- marketcenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_15_db.sql targets=['127.0.0.1']
+- nddz_dbmbase: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/nddz_dbmbase_db.sql targets=['127.0.0.1']
+- paikudb: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paikudb_db.sql targets=['127.0.0.1']
+- pay_order_center_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_00_db.sql targets=['127.0.0.1']
+- pay_order_center_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_01_db.sql targets=['127.0.0.1']
+- pay_order_center_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_02_db.sql targets=['127.0.0.1']
+- pay_order_center_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_03_db.sql targets=['127.0.0.1']
+- pay_order_center_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_04_db.sql targets=['127.0.0.1']
+- pay_order_center_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_05_db.sql targets=['127.0.0.1']
+- pay_order_center_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_06_db.sql targets=['127.0.0.1']
+- pay_order_center_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_07_db.sql targets=['127.0.0.1']
+- pay_order_center_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_08_db.sql targets=['127.0.0.1']
+- pay_order_center_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_09_db.sql targets=['127.0.0.1']
+- pay_order_center_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_10_db.sql targets=['127.0.0.1']
+- pay_order_center_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_11_db.sql targets=['127.0.0.1']
+- pay_order_center_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_12_db.sql targets=['127.0.0.1']
+- pay_order_center_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_13_db.sql targets=['127.0.0.1']
+- pay_order_center_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_14_db.sql targets=['127.0.0.1']
+- pay_order_center_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_15_db.sql targets=['127.0.0.1']
+- paymentcenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_00_db.sql targets=['127.0.0.1']
+- paymentcenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_01_db.sql targets=['127.0.0.1']
+- paymentcenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_02_db.sql targets=['127.0.0.1']
+- paymentcenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_03_db.sql targets=['127.0.0.1']
+- paymentcenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_04_db.sql targets=['127.0.0.1']
+- paymentcenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_05_db.sql targets=['127.0.0.1']
+- paymentcenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_06_db.sql targets=['127.0.0.1']
+- paymentcenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_07_db.sql targets=['127.0.0.1']
+- paymentcenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_08_db.sql targets=['127.0.0.1']
+- paymentcenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_09_db.sql targets=['127.0.0.1']
+- paymentcenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_10_db.sql targets=['127.0.0.1']
+- paymentcenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_11_db.sql targets=['127.0.0.1']
+- paymentcenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_12_db.sql targets=['127.0.0.1']
+- paymentcenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_13_db.sql targets=['127.0.0.1']
+- paymentcenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_14_db.sql targets=['127.0.0.1']
+- paymentcenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_15_db.sql targets=['127.0.0.1']
+- prop_extension_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_00_db.sql targets=['127.0.0.1']
+- prop_extension_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_01_db.sql targets=['127.0.0.1']
+- prop_extension_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_02_db.sql targets=['127.0.0.1']
+- prop_extension_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_03_db.sql targets=['127.0.0.1']
+- prop_extension_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_04_db.sql targets=['127.0.0.1']
+- prop_extension_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_05_db.sql targets=['127.0.0.1']
+- prop_extension_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_06_db.sql targets=['127.0.0.1']
+- prop_extension_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_07_db.sql targets=['127.0.0.1']
+- prop_extension_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_08_db.sql targets=['127.0.0.1']
+- prop_extension_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_09_db.sql targets=['127.0.0.1']
+- prop_extension_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_10_db.sql targets=['127.0.0.1']
+- prop_extension_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_11_db.sql targets=['127.0.0.1']
+- prop_extension_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_12_db.sql targets=['127.0.0.1']
+- prop_extension_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_13_db.sql targets=['127.0.0.1']
+- prop_extension_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_14_db.sql targets=['127.0.0.1']
+- prop_extension_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_15_db.sql targets=['127.0.0.1']
+- propcenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_00_db.sql targets=['127.0.0.1']
+- propcenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_01_db.sql targets=['127.0.0.1']
+- propcenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_02_db.sql targets=['127.0.0.1']
+- propcenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_03_db.sql targets=['127.0.0.1']
+- propcenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_04_db.sql targets=['127.0.0.1']
+- propcenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_05_db.sql targets=['127.0.0.1']
+- propcenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_06_db.sql targets=['127.0.0.1']
+- propcenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_07_db.sql targets=['127.0.0.1']
+- propcenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_08_db.sql targets=['127.0.0.1']
+- propcenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_09_db.sql targets=['127.0.0.1']
+- propcenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_10_db.sql targets=['127.0.0.1']
+- propcenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_11_db.sql targets=['127.0.0.1']
+- propcenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_12_db.sql targets=['127.0.0.1']
+- propcenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_13_db.sql targets=['127.0.0.1']
+- propcenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_14_db.sql targets=['127.0.0.1']
+- propcenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_15_db.sql targets=['127.0.0.1']
+- propcenter_16: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_16_db.sql targets=['127.0.0.1']
+- propcenter_17: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_17_db.sql targets=['127.0.0.1']
+- propcenter_18: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_18_db.sql targets=['127.0.0.1']
+- propcenter_19: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_19_db.sql targets=['127.0.0.1']
+- propcenter_20: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_20_db.sql targets=['127.0.0.1']
+- propcenter_21: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_21_db.sql targets=['127.0.0.1']
+- propcenter_22: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_22_db.sql targets=['127.0.0.1']
+- propcenter_23: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_23_db.sql targets=['127.0.0.1']
+- propcenter_24: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_24_db.sql targets=['127.0.0.1']
+- propcenter_25: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_25_db.sql targets=['127.0.0.1']
+- propcenter_26: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_26_db.sql targets=['127.0.0.1']
+- propcenter_27: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_27_db.sql targets=['127.0.0.1']
+- propcenter_28: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_28_db.sql targets=['127.0.0.1']
+- propcenter_29: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_29_db.sql targets=['127.0.0.1']
+- propcenter_30: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_30_db.sql targets=['127.0.0.1']
+- propcenter_31: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_31_db.sql targets=['127.0.0.1']
+- rankingcenter: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/rankingcenter_db.sql targets=['127.0.0.1']
+- serverinfodb: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/serverinfodb_db.sql targets=['127.0.0.1']
+- shopcenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_00_db.sql targets=['127.0.0.1']
+- shopcenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_01_db.sql targets=['127.0.0.1']
+- shopcenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_02_db.sql targets=['127.0.0.1']
+- shopcenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_03_db.sql targets=['127.0.0.1']
+- shopcenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_04_db.sql targets=['127.0.0.1']
+- shopcenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_05_db.sql targets=['127.0.0.1']
+- shopcenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_06_db.sql targets=['127.0.0.1']
+- shopcenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_07_db.sql targets=['127.0.0.1']
+- shopcenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_08_db.sql targets=['127.0.0.1']
+- shopcenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_09_db.sql targets=['127.0.0.1']
+- shopcenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_10_db.sql targets=['127.0.0.1']
+- shopcenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_11_db.sql targets=['127.0.0.1']
+- shopcenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_12_db.sql targets=['127.0.0.1']
+- shopcenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_13_db.sql targets=['127.0.0.1']
+- shopcenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_14_db.sql targets=['127.0.0.1']
+- shopcenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_15_db.sql targets=['127.0.0.1']
+- taskcenterdb_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_00_db.sql targets=['127.0.0.1']
+- taskcenterdb_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_01_db.sql targets=['127.0.0.1']
+- taskcenterdb_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_02_db.sql targets=['127.0.0.1']
+- taskcenterdb_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_03_db.sql targets=['127.0.0.1']
+- taskcenterdb_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_04_db.sql targets=['127.0.0.1']
+- taskcenterdb_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_05_db.sql targets=['127.0.0.1']
+- taskcenterdb_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_06_db.sql targets=['127.0.0.1']
+- taskcenterdb_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_07_db.sql targets=['127.0.0.1']
+- taskcenterdb_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_08_db.sql targets=['127.0.0.1']
+- taskcenterdb_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_09_db.sql targets=['127.0.0.1']
+- taskcenterdb_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_10_db.sql targets=['127.0.0.1']
+- taskcenterdb_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_11_db.sql targets=['127.0.0.1']
+- taskcenterdb_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_12_db.sql targets=['127.0.0.1']
+- taskcenterdb_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_13_db.sql targets=['127.0.0.1']
+- taskcenterdb_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_14_db.sql targets=['127.0.0.1']
+- taskcenterdb_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_15_db.sql targets=['127.0.0.1']
+- usercenter_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_00_db.sql targets=['127.0.0.1']
+- usercenter_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_01_db.sql targets=['127.0.0.1']
+- usercenter_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_02_db.sql targets=['127.0.0.1']
+- usercenter_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_03_db.sql targets=['127.0.0.1']
+- usercenter_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_04_db.sql targets=['127.0.0.1']
+- usercenter_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_05_db.sql targets=['127.0.0.1']
+- usercenter_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_06_db.sql targets=['127.0.0.1']
+- usercenter_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_07_db.sql targets=['127.0.0.1']
+- usercenter_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_08_db.sql targets=['127.0.0.1']
+- usercenter_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_09_db.sql targets=['127.0.0.1']
+- usercenter_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_10_db.sql targets=['127.0.0.1']
+- usercenter_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_11_db.sql targets=['127.0.0.1']
+- usercenter_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_12_db.sql targets=['127.0.0.1']
+- usercenter_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_13_db.sql targets=['127.0.0.1']
+- usercenter_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_14_db.sql targets=['127.0.0.1']
+- usercenter_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_15_db.sql targets=['127.0.0.1']
+- usergamehalldb_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_00_db.sql targets=['127.0.0.1']
+- usergamehalldb_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_01_db.sql targets=['127.0.0.1']
+- usergamehalldb_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_02_db.sql targets=['127.0.0.1']
+- usergamehalldb_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_03_db.sql targets=['127.0.0.1']
+- usergamehalldb_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_04_db.sql targets=['127.0.0.1']
+- usergamehalldb_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_05_db.sql targets=['127.0.0.1']
+- usergamehalldb_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_06_db.sql targets=['127.0.0.1']
+- usergamehalldb_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_07_db.sql targets=['127.0.0.1']
+- usergamehalldb_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_08_db.sql targets=['127.0.0.1']
+- usergamehalldb_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_09_db.sql targets=['127.0.0.1']
+- usergamehalldb_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_10_db.sql targets=['127.0.0.1']
+- usergamehalldb_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_11_db.sql targets=['127.0.0.1']
+- usergamehalldb_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_12_db.sql targets=['127.0.0.1']
+- usergamehalldb_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_13_db.sql targets=['127.0.0.1']
+- usergamehalldb_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_14_db.sql targets=['127.0.0.1']
+- usergamehalldb_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_15_db.sql targets=['127.0.0.1']
+- usertreasuredb_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_00_db.sql targets=['127.0.0.1']
+- usertreasuredb_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_01_db.sql targets=['127.0.0.1']
+- usertreasuredb_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_02_db.sql targets=['127.0.0.1']
+- usertreasuredb_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_03_db.sql targets=['127.0.0.1']
+- usertreasuredb_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_04_db.sql targets=['127.0.0.1']
+- usertreasuredb_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_05_db.sql targets=['127.0.0.1']
+- usertreasuredb_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_06_db.sql targets=['127.0.0.1']
+- usertreasuredb_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_07_db.sql targets=['127.0.0.1']
+- usertreasuredb_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_08_db.sql targets=['127.0.0.1']
+- usertreasuredb_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_09_db.sql targets=['127.0.0.1']
+- usertreasuredb_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_10_db.sql targets=['127.0.0.1']
+- usertreasuredb_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_11_db.sql targets=['127.0.0.1']
+- usertreasuredb_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_12_db.sql targets=['127.0.0.1']
+- usertreasuredb_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_13_db.sql targets=['127.0.0.1']
+- usertreasuredb_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_14_db.sql targets=['127.0.0.1']
+- usertreasuredb_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_15_db.sql targets=['127.0.0.1']
+- webcustom_00: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_00_db.sql targets=['127.0.0.1']
+- webcustom_01: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_01_db.sql targets=['127.0.0.1']
+- webcustom_02: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_02_db.sql targets=['127.0.0.1']
+- webcustom_03: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_03_db.sql targets=['127.0.0.1']
+- webcustom_04: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_04_db.sql targets=['127.0.0.1']
+- webcustom_05: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_05_db.sql targets=['127.0.0.1']
+- webcustom_06: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_06_db.sql targets=['127.0.0.1']
+- webcustom_07: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_07_db.sql targets=['127.0.0.1']
+- webcustom_08: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_08_db.sql targets=['127.0.0.1']
+- webcustom_09: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_09_db.sql targets=['127.0.0.1']
+- webcustom_10: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_10_db.sql targets=['127.0.0.1']
+- webcustom_11: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_11_db.sql targets=['127.0.0.1']
+- webcustom_12: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_12_db.sql targets=['127.0.0.1']
+- webcustom_13: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_13_db.sql targets=['127.0.0.1']
+- webcustom_14: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_14_db.sql targets=['127.0.0.1']
+- webcustom_15: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_15_db.sql targets=['127.0.0.1']
+
+import_ok:
+- acc_manager -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/acc_manager_db.sql
+- activitycenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_02_db.sql
+- activitycenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_03_db.sql
+- activitycenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_01_db.sql
+- activitycenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_04_db.sql
+- activitycenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_00_db.sql
+- activitycenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_05_db.sql
+- apolloconfigdb -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/apolloconfigdb_db.sql
+- apolloportaldb -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/apolloportaldb_db.sql
+- activitycenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_08_db.sql
+- activitycenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_06_db.sql
+- activitycenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_11_db.sql
+- cas -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/cas_db.sql
+- activitycenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_09_db.sql
+- activitycenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_07_db.sql
+- basicservicesdb -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/basicservicesdb_db.sql
+- cas_user -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/cas_user_db.sql
+- archery -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/archery_db.sql
+- activitycenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_10_db.sql
+- activitycenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_14_db.sql
+- activitycenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_12_db.sql
+- activitycenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_13_db.sql
+- activitycenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/activitycenter_15_db.sql
+- commoditycenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_00_db.sql
+- commoditycenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_01_db.sql
+- commoditycenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_04_db.sql
+- commoditycenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_05_db.sql
+- commoditycenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_03_db.sql
+- commoditycenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_02_db.sql
+- config_platform -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/config_platform_db.sql
+- dec_db -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/dec_db_db.sql
+- herocenter -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/herocenter_db.sql
+- managetool -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/managetool_db.sql
+- commoditycenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_06_db.sql
+- commoditycenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_08_db.sql
+- commoditycenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_09_db.sql
+- commoditycenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_10_db.sql
+- commoditycenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_07_db.sql
+- commoditycenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_11_db.sql
+- marketcenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_00_db.sql
+- marketcenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_01_db.sql
+- marketcenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_02_db.sql
+- marketcenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_03_db.sql
+- marketcenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_04_db.sql
+- marketcenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_05_db.sql
+- commoditycenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_12_db.sql
+- marketcenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_06_db.sql
+- marketcenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_07_db.sql
+- commoditycenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_13_db.sql
+- commoditycenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_14_db.sql
+- nddz_dbmbase -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/nddz_dbmbase_db.sql
+- commoditycenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/commoditycenter_15_db.sql
+- marketcenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_08_db.sql
+- marketcenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_11_db.sql
+- marketcenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_09_db.sql
+- marketcenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_10_db.sql
+- marketcenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_12_db.sql
+- paikudb -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paikudb_db.sql
+- marketcenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_13_db.sql
+- pay_order_center_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_01_db.sql
+- pay_order_center_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_02_db.sql
+- pay_order_center_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_00_db.sql
+- pay_order_center_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_03_db.sql
+- marketcenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_15_db.sql
+- marketcenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/marketcenter_14_db.sql
+- pay_order_center_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_04_db.sql
+- pay_order_center_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_05_db.sql
+- pay_order_center_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_06_db.sql
+- pay_order_center_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_07_db.sql
+- paymentcenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_01_db.sql
+- pay_order_center_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_08_db.sql
+- pay_order_center_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_09_db.sql
+- paymentcenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_02_db.sql
+- paymentcenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_00_db.sql
+- pay_order_center_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_10_db.sql
+- pay_order_center_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_11_db.sql
+- pay_order_center_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_12_db.sql
+- paymentcenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_03_db.sql
+- paymentcenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_04_db.sql
+- paymentcenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_05_db.sql
+- pay_order_center_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_13_db.sql
+- paymentcenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_08_db.sql
+- paymentcenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_06_db.sql
+- paymentcenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_10_db.sql
+- paymentcenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_09_db.sql
+- pay_order_center_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_15_db.sql
+- paymentcenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_07_db.sql
+- paymentcenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_11_db.sql
+- paymentcenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_13_db.sql
+- paymentcenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_12_db.sql
+- pay_order_center_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/pay_order_center_14_db.sql
+- paymentcenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_14_db.sql
+- paymentcenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/paymentcenter_15_db.sql
+- prop_extension_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_05_db.sql
+- prop_extension_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_04_db.sql
+- prop_extension_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_02_db.sql
+- prop_extension_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_01_db.sql
+- prop_extension_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_00_db.sql
+- prop_extension_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_03_db.sql
+- prop_extension_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_08_db.sql
+- prop_extension_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_06_db.sql
+- prop_extension_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_09_db.sql
+- prop_extension_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_10_db.sql
+- prop_extension_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_07_db.sql
+- prop_extension_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_11_db.sql
+- propcenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_00_db.sql
+- propcenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_02_db.sql
+- propcenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_01_db.sql
+- propcenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_03_db.sql
+- propcenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_04_db.sql
+- propcenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_05_db.sql
+- propcenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_06_db.sql
+- propcenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_07_db.sql
+- propcenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_08_db.sql
+- propcenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_09_db.sql
+- propcenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_10_db.sql
+- propcenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_11_db.sql
+- propcenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_12_db.sql
+- propcenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_13_db.sql
+- prop_extension_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_12_db.sql
+- prop_extension_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_13_db.sql
+- propcenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_14_db.sql
+- prop_extension_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_14_db.sql
+- propcenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_15_db.sql
+- prop_extension_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/prop_extension_15_db.sql
+- propcenter_16 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_16_db.sql
+- propcenter_17 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_17_db.sql
+- propcenter_18 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_18_db.sql
+- propcenter_19 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_19_db.sql
+- propcenter_20 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_20_db.sql
+- propcenter_21 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_21_db.sql
+- rankingcenter -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/rankingcenter_db.sql
+- propcenter_22 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_22_db.sql
+- serverinfodb -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/serverinfodb_db.sql
+- propcenter_24 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_24_db.sql
+- propcenter_23 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_23_db.sql
+- propcenter_25 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_25_db.sql
+- propcenter_26 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_26_db.sql
+- propcenter_27 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_27_db.sql
+- propcenter_28 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_28_db.sql
+- propcenter_30 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_30_db.sql
+- propcenter_29 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_29_db.sql
+- propcenter_31 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/propcenter_31_db.sql
+- shopcenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_03_db.sql
+- shopcenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_00_db.sql
+- shopcenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_01_db.sql
+- shopcenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_04_db.sql
+- shopcenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_05_db.sql
+- shopcenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_02_db.sql
+- shopcenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_07_db.sql
+- shopcenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_08_db.sql
+- shopcenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_09_db.sql
+- shopcenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_06_db.sql
+- shopcenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_10_db.sql
+- shopcenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_11_db.sql
+- taskcenterdb_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_00_db.sql
+- taskcenterdb_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_01_db.sql
+- taskcenterdb_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_03_db.sql
+- taskcenterdb_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_02_db.sql
+- taskcenterdb_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_04_db.sql
+- taskcenterdb_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_05_db.sql
+- shopcenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_12_db.sql
+- shopcenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_14_db.sql
+- taskcenterdb_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_07_db.sql
+- shopcenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_15_db.sql
+- shopcenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/shopcenter_13_db.sql
+- taskcenterdb_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_06_db.sql
+- usercenter_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_00_db.sql
+- taskcenterdb_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_08_db.sql
+- usercenter_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_01_db.sql
+- usercenter_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_02_db.sql
+- usercenter_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_03_db.sql
+- taskcenterdb_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_10_db.sql
+- usercenter_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_04_db.sql
+- usercenter_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_05_db.sql
+- usercenter_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_06_db.sql
+- usercenter_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_07_db.sql
+- usercenter_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_08_db.sql
+- usercenter_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_09_db.sql
+- usercenter_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_10_db.sql
+- usercenter_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_13_db.sql
+- usercenter_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_12_db.sql
+- usercenter_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_11_db.sql
+- usercenter_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_15_db.sql
+- usercenter_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usercenter_14_db.sql
+- taskcenterdb_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_11_db.sql
+- usergamehalldb_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_01_db.sql
+- taskcenterdb_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_09_db.sql
+- usergamehalldb_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_02_db.sql
+- usergamehalldb_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_03_db.sql
+- usergamehalldb_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_00_db.sql
+- usergamehalldb_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_04_db.sql
+- taskcenterdb_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_13_db.sql
+- usergamehalldb_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_05_db.sql
+- taskcenterdb_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_12_db.sql
+- usergamehalldb_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_06_db.sql
+- usergamehalldb_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_07_db.sql
+- usergamehalldb_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_08_db.sql
+- usergamehalldb_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_09_db.sql
+- usergamehalldb_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_10_db.sql
+- usergamehalldb_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_11_db.sql
+- usergamehalldb_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_14_db.sql
+- taskcenterdb_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_14_db.sql
+- usergamehalldb_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_15_db.sql
+- usergamehalldb_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_12_db.sql
+- usergamehalldb_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usergamehalldb_13_db.sql
+- taskcenterdb_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/taskcenterdb_15_db.sql
+- usertreasuredb_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_04_db.sql
+- usertreasuredb_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_02_db.sql
+- usertreasuredb_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_03_db.sql
+- usertreasuredb_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_01_db.sql
+- usertreasuredb_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_00_db.sql
+- usertreasuredb_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_05_db.sql
+- usertreasuredb_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_07_db.sql
+- usertreasuredb_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_06_db.sql
+- usertreasuredb_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_09_db.sql
+- usertreasuredb_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_08_db.sql
+- usertreasuredb_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_10_db.sql
+- usertreasuredb_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_11_db.sql
+- usertreasuredb_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_13_db.sql
+- usertreasuredb_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_12_db.sql
+- usertreasuredb_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_14_db.sql
+- webcustom_01 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_01_db.sql
+- usertreasuredb_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/usertreasuredb_15_db.sql
+- webcustom_03 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_03_db.sql
+- webcustom_05 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_05_db.sql
+- webcustom_04 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_04_db.sql
+- webcustom_02 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_02_db.sql
+- webcustom_07 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_07_db.sql
+- webcustom_00 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_00_db.sql
+- webcustom_06 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_06_db.sql
+- webcustom_08 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_08_db.sql
+- webcustom_10 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_10_db.sql
+- webcustom_09 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_09_db.sql
+- webcustom_11 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_11_db.sql
+- webcustom_12 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_12_db.sql
+- webcustom_14 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_14_db.sql
+- webcustom_13 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_13_db.sql
+- webcustom_15 -> 127.0.0.1 :: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_164554/source_dump/self_test/127.0.0.1/webcustom_15_db.sql
+
+import_fail:

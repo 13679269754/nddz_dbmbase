@@ -1,0 +1,54 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: web_platform/backend/Dockerfile.backend
+    container_name: dbmbase-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONIOENCODING=utf-8
+    volumes:
+      - ./log:/app/log
+      - ./sql_upgrade:/app/sql_upgrade
+      - ./sql_rollback:/app/sql_rollback
+      - ./report:/app/report
+      - ./temp_uploads:/app/temp_uploads
+      - ./db_config.json:/app/db_config.json:ro
+      - ./slow_analyzer_config.json:/app/slow_analyzer_config.json:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  frontend:
+    build:
+      context: ./web_platform/frontend
+      dockerfile: Dockerfile.frontend
+      args:
+        - VITE_API_BASE_URL=http://backend:8000
+    container_name: dbmbase-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+networks:
+  default:
+    name: dbmbase-network

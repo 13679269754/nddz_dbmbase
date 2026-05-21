@@ -1,0 +1,10 @@
+-- batch: 20260511114324_f9afdcda
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: webcustom_05
+-- table_prefix: t_fengyun_theatercommand
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 30
+-- effective_retain_months: 6
+-- generated_at: 2026-05-11 11:43:24

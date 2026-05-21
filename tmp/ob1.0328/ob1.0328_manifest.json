@@ -1,0 +1,12 @@
+{
+  "env": "qa",
+  "version": "ob1.0328",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/qa/NDDZ_qa_ob1.0328_20260414/NDDZ_0.0.0_20260414_step1/bili/10.214.52.96/basicservicesdb_t_alter_notice_config.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/qa/NDDZ_qa_ob1.0328_20260414_merged.sql"
+  ],
+  "rollback_files": [],
+  "generated_at": "2026-04-14 22:59:23",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/ob1.0328.sql"
+}

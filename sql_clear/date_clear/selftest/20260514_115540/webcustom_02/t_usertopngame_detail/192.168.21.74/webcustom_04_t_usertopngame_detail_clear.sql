@@ -1,0 +1,19 @@
+-- batch: 20260514120359_51d5bce9
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: webcustom_04
+-- table_prefix: t_usertopngame_detail
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 12:03:59
+
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_100`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_116`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_20`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_36`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_4`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_52`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_68`;
+DROP TABLE IF EXISTS `webcustom_04`.`t_usertopngame_detail_202603_84`;

@@ -1,0 +1,10 @@
+-- batch: 20260511172201_6cf2b9d0
+-- env: selftest2
+-- host: 192.168.21.74
+-- schema: activitycenter_02
+-- table_prefix: t_activities_user_record
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-11 17:22:02

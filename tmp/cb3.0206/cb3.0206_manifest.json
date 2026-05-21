@@ -1,0 +1,33 @@
+{
+  "env": "prod",
+  "version": "cb3.0206",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.97.17/taskcenterdb_t_task_content_config.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step2/bili/10.214.97.17/taskcenterdb_00_t_task_target_config.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step3/bili/10.214.97.17/taskcenterdb_00_t_task_monitor.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.12/taskcenterdb_04_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.128/taskcenterdb_07_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.20/taskcenterdb_09_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.22/taskcenterdb_11_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.25/taskcenterdb_14_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.29/taskcenterdb_08_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.36/taskcenterdb_03_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.38/taskcenterdb_05_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.4/taskcenterdb_15_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.40/taskcenterdb_01_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.42/taskcenterdb_02_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.44/taskcenterdb_13_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.47/taskcenterdb_10_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.73/taskcenterdb_12_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.85/taskcenterdb_00_t_user_task_progress.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0206_20260420/NDDZ_0.0.0_20260420_step4/bili/10.214.104.92/taskcenterdb_06_t_user_task_progress.sql"
+  ],
+  "rollback_files": [],
+  "generated_at": "2026-04-20 15:46:42",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/sql_source/cb3.0206.sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/cb3.0206.sql",
+  "zip_path": null,
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/prod",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/prod/cb3.0206"
+}

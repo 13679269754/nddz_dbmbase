@@ -1,0 +1,12 @@
+-- Source: usergamehalldb_12.t_user_first_enter_playing
+-- Backup Time: 2026-04-10 11:16:24.382726
+USE `usergamehalldb_12`;
+CREATE TABLE `t_user_first_enter_playing` (
+  `SysId` bigint NOT NULL AUTO_INCREMENT COMMENT '自增ID',
+  `UserId` bigint NOT NULL DEFAULT '0' COMMENT '用户ID',
+  `PlayMethod` int NOT NULL DEFAULT '0' COMMENT '玩法 1=三国风云',
+  `CreateDate` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) COMMENT '添加时间',
+  `UpTime` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3) COMMENT '更新时间',
+  PRIMARY KEY (`SysId`),
+  UNIQUE KEY `uniq_userPlay` (`UserId`,`PlayMethod`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='首次进入游戏玩法表(按用ID分表)';

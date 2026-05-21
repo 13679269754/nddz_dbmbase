@@ -1,0 +1,10 @@
+-- batch: 20260514175807_d92f21b3
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: prop_extension_05
+-- table_prefix: t_order
+-- table_mode: daily_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 17:58:08

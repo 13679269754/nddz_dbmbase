@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Git
+.git/
+.gitignore
+
+# 日志文件 - 全部排除
+log/
+*.log
+
+# 生成的 SQL 包 - 全部排除（但保留目录结构）
+sql_upgrade/*
+sql_rollback/*
+!sql_upgrade/.gitkeep
+!sql_rollback/.gitkeep
+
+# 报告文件 - 全部排除
+report/
+
+# 临时上传文件 - 全部排除
+temp_uploads/
+tmp/
+temp_scripts/
+
+# SQLite 数据库
+web_platform/backend/app.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.example
+
+# Docker
+docker-compose*.yml
+Dockerfile*
+
+# 镜像导出文件
+*.tar
+*.tar.gz
+
+# Backups
+backups/
+*.bak
+
+# Test files
+test_*.py
+*_test.py
+
+# Python
+.Python
+*.pyd

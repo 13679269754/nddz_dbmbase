@@ -1,0 +1,38 @@
+FROM python:3.10-slim
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    default-mysql-client \
+    && rm -rf /var/lib/apt/lists/*
+
+# 保持与原部署相同的路径结构
+WORKDIR /root/scripts/sharding_sql
+
+# Copy backend requirements and install
+COPY web_platform/backend/requirements.txt ./web_platform/backend/requirements.txt
+RUN pip install --no-cache-dir -r ./web_platform/backend/requirements.txt
+
+# Copy entire project
+COPY . .
+
+# Install root-level requirements if exists
+RUN if [ -f requirements.txt ]; then pip install --no-cache-dir -r requirements.txt; fi
+
+# Create necessary directories (保持与原部署一致的路径)
+RUN mkdir -p /root/scripts/sharding_sql/log \
+    /root/scripts/sharding_sql/sql_upgrade \
+    /root/scripts/sharding_sql/sql_rollback \
+    /root/scripts/sharding_sql/report \
+    /root/scripts/sharding_sql/temp_uploads
+
+# Set environment variables
+ENV PYTHONUNBUFFERED=1
+ENV PYTHONIOENCODING=utf-8
+
+# Expose port 8000
+EXPOSE 8000
+
+# Start the application
+WORKDIR /root/scripts/sharding_sql/web_platform/backend
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]

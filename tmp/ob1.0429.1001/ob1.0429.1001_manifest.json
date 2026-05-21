@@ -1,0 +1,22 @@
+{
+  "env": "release",
+  "version": "ob1.0429.1001",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/release/NDDZ_release_ob1.0429.1001_20260428/NDDZ_0.0.0_20260428_step1/bili/10.214.54.45/config_platform_gmt_t_batch_data_rollback_record.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/release/NDDZ_release_ob1.0429.1001_20260428/NDDZ_0.0.0_20260428_step2/bili/10.214.54.45/config_platform_gmt_t_batch_data_rollback_log.sql"
+  ],
+  "archive_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/release/NDDZ_release_ob1.0429.1001_20260428_merged.sql"
+  ],
+  "rollback_files": [
+    "/root/scripts/sharding_sql/sql_rollback/release/ob1.0429.1001/NDDZ_release_ob1.0429.1001_20260428/NDDZ_0.0.0_20260428_step1/bili/10.214.54.45/config_platform_gmt_t_batch_data_rollback_record.sql",
+    "/root/scripts/sharding_sql/sql_rollback/release/ob1.0429.1001/NDDZ_release_ob1.0429.1001_20260428/NDDZ_0.0.0_20260428_step2/bili/10.214.54.45/config_platform_gmt_t_batch_data_rollback_log.sql"
+  ],
+  "generated_at": "2026-04-28 18:01:47",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/sql_source/ob1.0429.1001.sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/ob1.0429.1001.sql",
+  "zip_path": "/root/scripts/sharding_sql/sql_upgrade/release/NDDZ_release_ob1.0429.1001_20260428.zip",
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/release",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/release/ob1.0429.1001"
+}

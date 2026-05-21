@@ -1,0 +1,12 @@
+{
+  "host": "172.168.21.74",
+  "port": 22,
+  "user": "root",
+  "auth": {
+    "type": "key",
+    "private_key_path": "$SSH_PRIVATE_KEY"
+  },
+  "remote_root": "/root/scripts/sharding_sql",
+  "python_path": "/usr/bin/python3",
+  "log_dir": "/root/scripts/sharding_sql/logs"
+}

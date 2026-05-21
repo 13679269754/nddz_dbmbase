@@ -1,0 +1,51 @@
+{
+  "env": "selftest",
+  "version": "2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_00_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_01_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_02_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_03_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_04_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_05_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_06_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_07_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_08_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_09_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_10_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_11_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_12_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_13_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_14_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_15_t_global_personal_msg_relation.sql"
+  ],
+  "archive_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519_merged.sql"
+  ],
+  "rollback_files": [
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_00_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_01_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_02_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_03_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_04_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_05_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_06_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_07_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_08_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_09_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_10_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_11_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_12_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_13_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_14_t_global_personal_msg_relation.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519/NDDZ_0.0.0_20260519_step1/bili/192.168.21.74/marketcenter_15_t_global_personal_msg_relation.sql"
+  ],
+  "generated_at": "2026-05-19 20:36:14",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/temp_uploads/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src.sql",
+  "src_sql": "/root/scripts/sharding_sql/temp_uploads/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src.sql",
+  "zip_path": "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src_20260519.zip",
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/selftest",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/selftest/2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src",
+  "rollback_zip": "/root/scripts/sharding_sql/sql_rollback/selftest/NDDZ_selftest_2e1d4025-cf4d-47e9-aad3-4c7214aa6e3b_src.rollback_20260519.zip"
+}

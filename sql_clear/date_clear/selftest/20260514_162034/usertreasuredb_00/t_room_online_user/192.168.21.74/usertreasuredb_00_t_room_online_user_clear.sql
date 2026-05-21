@@ -1,0 +1,10 @@
+-- batch: 20260514162350_c9ce79a9
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: usertreasuredb_00
+-- table_prefix: t_room_online_user
+-- table_mode: daily
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 16:23:50

@@ -1,0 +1,13 @@
+{
+  "env": "prod",
+  "version": "cb3.0410_test",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0410_test_20260411/NDDZ_0.0.0_20260411_step1/bili/10.214.104.75/config_platform_svn_sync_record.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.0410_test_20260411/NDDZ_0.0.0_20260411_step2/bili/10.214.104.75/config_platform_svn_sync_record_item.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/cb3.0410_test_aggregated.sql"
+  ],
+  "rollback_files": [],
+  "generated_at": "2026-04-11 16:52:31",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/cb3.0410_test.sql"
+}

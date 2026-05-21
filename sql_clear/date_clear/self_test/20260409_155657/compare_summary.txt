@@ -1,0 +1,341 @@
+task_type: compare
+env: self_test
+generated_at: 2026-04-09 15:56:59
+task_total: 33
+task_ok: 0
+task_failed: 33
+created_count: 0
+cleared_count: 0
+skip_count: 0
+fail_count: 0
+
+details:
+1. target=activitycenter.t_activities_user_record
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+2. target=commoditycenter_00.t_commodity_limit_month
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+3. target=commoditycenter.t_commodity_order_item
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+4. target=commoditycenter_00.t_commodity_log_daily
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+5. target=commoditycenter.t_commodity_order
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+6. target=marketcenter.t_global_personal_relation
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+7. target=marketcenter.t_personal_attachments
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+8. target=pay_order_center_00.t_commodity_limit_month
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+9. target=marketcenter.t_personal_game_message
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+10. target=pay_order_center.t_commodity_order
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+11. target=pay_order_center_00.t_commodity_log_daily
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+12. target=pay_order_center.t_commodity_order_item
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+13. target=paymentcenter_00.t_pay_order_limit_daily
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+14. target=paymentcenter_00.t_pay_order_limit_month
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+15. target=prop_extension.t_order
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+16. target=paymentcenter.t_recharge_order_record
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+17. target=prop_extension.t_order_repair
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+18. target=prop_extension.t_order_item
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+19. target=shopcenter.t_user_recommend_gift_item
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+20. target=shopcenter.t_shop_order
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+21. target=shopcenter.t_shop_limit_log_month
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+22. target=shopcenter.t_user_recommend_gift
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+23. target=shopcenter.t_shop_limit_log_daily
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+24. target=shopcenter.t_user_recommend_gift_voucher
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+25. target=usergamehalldb_00.t_hall_online_user
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+26. target=webcustom.t_championships_crest_detail
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+27. target=usertreasuredb_00.t_room_online_user
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+28. target=webcustom.t_championships_detail
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+29. target=webcustom.t_fengyun_rankdetail
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+30. target=taskcenterdb.t_user_task_progress
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+31. target=webcustom_00.t_user_first_recharge_reward
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+32. target=webcustom.t_usertopngame_detail
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0
+
+33. target=webcustom.t_fengyun_theatercommand
+   ok=False
+   output_path=None
+   rollback_path=None
+   log_file=None
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=0

@@ -1,0 +1,10 @@
+-- batch: 20260514120405_4ecc72fd
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: webcustom_02
+-- table_prefix: t_championships_crest_detail
+-- table_mode: daily_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 12:04:06

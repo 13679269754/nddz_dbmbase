@@ -1,0 +1,82 @@
+# ============================================
+# 数据库分表治理脚本 - Docker Compose 部署配置
+# ============================================
+# 使用方式:
+#   1. 复制 .env.example 为 .env 并填写配置
+#   2. docker compose up -d
+#   3. 访问 http://localhost:${WEB_PORT}
+#
+# 端口配置（在 .env 文件中修改）:
+#   WEB_PORT=80        # 前端访问端口
+#   API_PORT=8000      # 后端 API 端口
+#
+# 路径说明：
+#   容器内保持 /root/scripts/sharding_sql 路径结构，与源码部署一致
+#   无需修改 db_config.json 中的 root_dir 配置
+# ============================================
+
+services:
+  # ── 后端服务 ──────────────────────────────
+  backend:
+    image: nddz_dbmbase-backend:${APP_VERSION:-0.3.3}
+    container_name: dbmbase-backend
+    restart: unless-stopped
+    ports:
+      - "${API_PORT:-8000}:8000"
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONIOENCODING=utf-8
+      - METADATA_CACHE_TTL=${METADATA_CACHE_TTL:-600}
+    volumes:
+      # 配置文件（只读挂载）
+      - ./db_config.json:/root/scripts/sharding_sql/db_config.json:ro
+      - ./slow_analyzer_config.json:/root/scripts/sharding_sql/slow_analyzer_config.json:ro
+      
+      # 数据目录（持久化）- 保持与原部署相同路径
+      - ./log:/root/scripts/sharding_sql/log                           # 运行日志
+      - ./sql_upgrade:/root/scripts/sharding_sql/sql_upgrade           # 生成的升级包
+      - ./sql_rollback:/root/scripts/sharding_sql/sql_rollback         # 回滚包
+      - ./sql_source:/root/scripts/sharding_sql/sql_source             # 源 SQL 文件
+      - ./report:/root/scripts/sharding_sql/report                     # HTML 报告
+      - ./temp_uploads:/root/scripts/sharding_sql/temp_uploads         # 临时上传文件
+      - ./doc:/root/scripts/sharding_sql/doc:ro                        # 文档目录（只读）
+      
+      # SQLite 数据库（任务历史）
+      - ./web_platform/backend/app.db:/root/scripts/sharding_sql/web_platform/backend/app.db
+    
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    
+    networks:
+      - dbmbase-network
+
+  # ── 前端服务 ──────────────────────────────
+  frontend:
+    image: nddz_dbmbase-frontend:${APP_VERSION:-0.3.3}
+    container_name: dbmbase-frontend
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-80}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    
+    networks:
+      - dbmbase-network
+
+# ── 网络配置 ──────────────────────────────
+networks:
+  dbmbase-network:
+    driver: bridge

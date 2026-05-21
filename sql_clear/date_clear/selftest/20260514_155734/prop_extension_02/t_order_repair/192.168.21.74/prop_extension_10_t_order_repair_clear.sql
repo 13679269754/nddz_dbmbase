@@ -1,0 +1,10 @@
+-- batch: 20260514155838_c205aca4
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: prop_extension_10
+-- table_prefix: t_order_repair
+-- table_mode: daily_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 15:58:38

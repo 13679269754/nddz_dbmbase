@@ -1,0 +1,10 @@
+-- batch: 20260511113402_22052e46
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: marketcenter_04
+-- table_prefix: t_personal_attachments
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 30
+-- effective_retain_months: 6
+-- generated_at: 2026-05-11 11:34:05

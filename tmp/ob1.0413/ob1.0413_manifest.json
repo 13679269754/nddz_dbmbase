@@ -1,0 +1,28 @@
+{
+  "env": "selftest",
+  "version": "ob1.0413",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step1/bili/192.168.21.74/config_platform_gmt_t_user_opt.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step2/bili/192.168.21.74/config_platform_gmt_t_rank_black_modify.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step3/bili/192.168.21.74/config_platform_gmt_t_user_login_white_task.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step4/bili/192.168.21.74/config_platform_gmt_t_simulation_recharge_modify.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step5/bili/192.168.21.74/config_platform_gmt_t_prop_operation_modify.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step6/bili/192.168.21.74/shopcenter_00_t_gift_code_relation.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423_merged.sql"
+  ],
+  "rollback_files": [
+    "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step1/bili/192.168.21.74/config_platform_gmt_t_user_opt.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step2/bili/192.168.21.74/config_platform_gmt_t_rank_black_modify.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step3/bili/192.168.21.74/config_platform_gmt_t_user_login_white_task.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step4/bili/192.168.21.74/config_platform_gmt_t_simulation_recharge_modify.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step5/bili/192.168.21.74/config_platform_gmt_t_prop_operation_modify.sql",
+    "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413/NDDZ_selftest_ob1.0413_20260423/NDDZ_0.0.0_20260423_step6/bili/192.168.21.74/shopcenter_00_t_gift_code_relation.sql"
+  ],
+  "generated_at": "2026-04-23 17:58:53",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/sql_source/ob1.0413.sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/ob1.0413.sql",
+  "zip_path": "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_ob1.0413_20260423.zip",
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/selftest",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/selftest/ob1.0413"
+}

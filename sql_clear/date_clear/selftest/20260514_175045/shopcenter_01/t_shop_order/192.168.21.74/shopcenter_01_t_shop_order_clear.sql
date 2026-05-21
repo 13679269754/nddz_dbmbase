@@ -1,0 +1,10 @@
+-- batch: 20260514175811_1da4b7c5
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: shopcenter_01
+-- table_prefix: t_shop_order
+-- table_mode: daily_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 17:58:11

@@ -1,0 +1,19 @@
+source_env: self_test
+target_env: self_test2
+mode: db
+db_filters: ['config_platform']
+table_filters: []
+exec: False
+generated_at: 2026-04-20 17:54:54
+source_backup_summary: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_175449/source_dump/self_test/config_backup_db_summary.txt
+target_backup_summary: /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_175449/target_backup/self_test2/config_backup_db_summary.txt
+planned_schema_count: 1
+import_success_count: 0
+import_fail_count: 0
+
+plan:
+- config_platform: src=/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_175449/source_dump/self_test/127.0.0.1/config_platform_db.sql targets=['127.0.0.1']
+
+import_ok:
+
+import_fail:

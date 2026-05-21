@@ -1,0 +1,74 @@
+{
+  "host": "192.168.21.74",
+  "port": 3306,
+  "user": "nddzroot",
+  "password": "nddz_pwd",
+  "db": "nddz_dbmbase",
+
+  "python_path": "/usr/local/bin/python3",
+  "root_dir": "/root/scripts/sharding_sql",
+  "out": null,
+  "log": null,
+  "debug": false,
+  "rollback_sql": false,
+  "db_count": null,
+  "total_shards": null,
+  "table_mode": "normal",
+  "precreate_days": 4,
+  "precreate_months": 2,
+  "retain_days": 4,
+  "retain_months": 3,
+  "log_retention_days": 30,
+  "single_file": null,
+
+  "invoke": [],
+  "exec": false,
+  "threads": 6,
+  "cleanup_mode": "truncate",
+  "backup_mode": "config_table",
+  "backup_db": null,
+  "backup_table": null,
+  "target_env": null,
+  "confirm_before_invoke": false,
+  "mysqldump_path": "/data1/mysql_server/bin/mysqldump",
+  "mysql_client_path": "/data1/mysql_server/bin/mysql",
+  "config_dump_dir": null,
+  "config_sync_dir": null,
+  "update_sharding_fields": true,
+  "delete_missing_meta": false,
+  "table_prefix": null,
+
+  "notification_enabled": true,
+  "dingtalk_enabled": true,
+  "wechat_enabled": false,
+  "mail_enabled": true,
+
+  "dingtalk_webhook": "https://oapi.dingtalk.com/robot/send?access_token=170457623d9269a27cc6efcbcabece3d12549bd39d6e50cf4df11e566f5f8137",
+  "dingtalk_webhook_invoke": "https://oapi.dingtalk.com/robot/send?access_token=170457623d9269a27cc6efcbcabece3d12549bd39d6e50cf4df11e566f5f8137",
+  "dingtalk_keyword": "sango",
+
+  "wechat_webhook": "",
+  "wechat_webhook_invoke": "",
+
+  "mail_host": "smtp.qiye.aliyun.com",
+  "mail_port": 465,
+  "mail_user": "shuaigun@fuyuncn.com",
+  "mail_password": "4KH7lt6XiLzR9B9e",
+  "mail_sender": "shuaigun@fuyuncn.com",
+  "mail_use_tls": false,
+  "mail_use_ssl": true,
+  "mail_to": [
+    "shuaigun@fuyuncn.com"
+  ],
+  "mail_cc": [],
+  "mail_mode": "smtp",
+  "mail_save_eml": true,
+  "mail_archive_dir": null,
+
+  "exclude_schemas": [
+    "__cdb_recycle_bin__","mysql", "information_schema", "performance_schema", "sys","table_backup"
+  ],
+  "exclude_tables": [
+    "source_db", "source_table", "source_db_config", "source_table_config", "source_env_config", "source_task_config", "source_log"
+  ]
+}

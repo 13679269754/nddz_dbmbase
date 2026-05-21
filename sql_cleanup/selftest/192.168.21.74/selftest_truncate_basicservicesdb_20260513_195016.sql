@@ -1,0 +1,13 @@
+TRUNCATE TABLE `basicservicesdb`.`t_accusation_report`;
+TRUNCATE TABLE `basicservicesdb`.`t_client_hot`;
+TRUNCATE TABLE `basicservicesdb`.`t_clienthot_macwhite`;
+TRUNCATE TABLE `basicservicesdb`.`t_function_switch`;
+TRUNCATE TABLE `basicservicesdb`.`t_game_popup_config`;
+TRUNCATE TABLE `basicservicesdb`.`t_general_starchange_record`;
+TRUNCATE TABLE `basicservicesdb`.`t_heroban_record`;
+TRUNCATE TABLE `basicservicesdb`.`t_marquee_config`;
+TRUNCATE TABLE `basicservicesdb`.`t_nickname_notice`;
+TRUNCATE TABLE `basicservicesdb`.`t_rank_blacklist`;
+TRUNCATE TABLE `basicservicesdb`.`t_reset_room`;
+TRUNCATE TABLE `basicservicesdb`.`t_simulation_recharge_record`;
+TRUNCATE TABLE `basicservicesdb`.`t_withdrawal_offline`;

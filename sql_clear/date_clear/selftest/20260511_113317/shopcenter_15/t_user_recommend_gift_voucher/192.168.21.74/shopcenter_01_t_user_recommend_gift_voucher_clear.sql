@@ -1,0 +1,10 @@
+-- batch: 20260511114150_ce3c5bf8
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: shopcenter_01
+-- table_prefix: t_user_recommend_gift_voucher
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 30
+-- effective_retain_months: 6
+-- generated_at: 2026-05-11 11:41:50

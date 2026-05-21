@@ -1,0 +1,30 @@
+{
+  "env": "prod",
+  "version": "cb3.021316.4",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.12/prop_extension_04_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.128/prop_extension_07_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.20/prop_extension_09_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.22/prop_extension_11_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.25/prop_extension_14_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.29/prop_extension_08_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.36/prop_extension_03_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.38/prop_extension_05_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.4/prop_extension_15_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.40/prop_extension_01_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.42/prop_extension_02_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.44/prop_extension_13_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.47/prop_extension_10_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.73/prop_extension_12_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.85/prop_extension_00_t_order_repair.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.4_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.92/prop_extension_06_t_order_repair.sql"
+  ],
+  "rollback_files": [],
+  "generated_at": "2026-04-20 15:46:41",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/sql_source/cb3.021316.4.sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/cb3.021316.4.sql",
+  "zip_path": null,
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/prod",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/prod/cb3.021316.4"
+}

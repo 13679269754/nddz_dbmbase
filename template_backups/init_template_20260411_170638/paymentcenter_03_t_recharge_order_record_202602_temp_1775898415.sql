@@ -1,0 +1,38 @@
+-- Source: paymentcenter_03.t_recharge_order_record_202602_temp
+-- Backup Time: 2026-04-11 17:06:55.424745
+USE `paymentcenter_03`;
+CREATE TABLE `t_recharge_order_record_202602_temp` (
+  `SysId` bigint unsigned NOT NULL AUTO_INCREMENT COMMENT '自增ID',
+  `CreateDate` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) COMMENT '创建时间',
+  `UserId` bigint NOT NULL DEFAULT '0',
+  `GameId` int DEFAULT '0',
+  `AppId` int NOT NULL DEFAULT '0' COMMENT '应用ID',
+  `OrderAmount` decimal(18,2) NOT NULL DEFAULT '0.00' COMMENT '订单金额',
+  `PaymentAmount` decimal(18,2) NOT NULL DEFAULT '0.00' COMMENT '支付金额',
+  `CommodityId` bigint DEFAULT '0' COMMENT '商品ID',
+  `OrderNumber` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '0' COMMENT '订单号',
+  `ThreeOrderNumber` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '0' COMMENT '第三方订单号',
+  `OrderStatus` tinyint NOT NULL DEFAULT '0' COMMENT '订单状态(0=未完成 1=已完成未发货 2=已完成已发货 3=支付失败 4=撤单 5 =退款 )',
+  `Descpt` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '' COMMENT '描述',
+  `PaymentTimes` datetime(3) DEFAULT NULL COMMENT '支付时间',
+  `SendTimes` datetime(3) DEFAULT NULL COMMENT '发货时间',
+  `ClientIp` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL DEFAULT '' COMMENT '客户端IP',
+  `ClientDeviceId` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT '' COMMENT '设备ID',
+  `ClientVersion` int DEFAULT '0' COMMENT '客户端版本号',
+  `RechargeType` int NOT NULL DEFAULT '0' COMMENT '充值类型(1=微信 2=支付宝 3=B站钱包 4=银行卡 5=财富券)',
+  `TradeType` int NOT NULL DEFAULT '0' COMMENT '支付交易类型(1=APP；2=Wap；3=H5等)',
+  `UnionId` int NOT NULL DEFAULT '0' COMMENT '主渠道',
+  `SiteId` int NOT NULL DEFAULT '0' COMMENT '子渠道',
+  `CommodityOrderNumber` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT '' COMMENT '商品订单号',
+  `PayAccount` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT '' COMMENT '支付账号',
+  `AID` varchar(128) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT '' COMMENT '卓信AID',
+  `SpareParamenter1` bigint NOT NULL DEFAULT '0' COMMENT '备用长整形1',
+  `SpareParameter2` bigint NOT NULL DEFAULT '0' COMMENT '备用长整形2',
+  `SpareParameter3` varchar(256) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT '' COMMENT '备用字符串3',
+  `SpareParameter4` varchar(256) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT '' COMMENT '备用字符串4',
+  PRIMARY KEY (`SysId`),
+  UNIQUE KEY `uq_OrderNumber` (`OrderNumber`),
+  KEY `idx_CreateCommodityID` (`CreateDate`,`CommodityId`),
+  KEY `idx_Create_Order` (`CreateDate`,`ThreeOrderNumber`),
+  KEY `idx_UserIDCreateKInd` (`CreateDate`,`UserId`,`GameId`,`OrderStatus`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='支付订单表(保留6个月数据，其余入仓,按月分，一个月一个表)';

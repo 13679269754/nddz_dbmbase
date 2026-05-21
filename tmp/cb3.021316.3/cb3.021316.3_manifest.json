@@ -1,0 +1,30 @@
+{
+  "env": "prod",
+  "version": "cb3.021316.3",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.12/webcustom_04_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.128/webcustom_07_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.20/webcustom_09_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.22/webcustom_11_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.25/webcustom_14_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.29/webcustom_08_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.36/webcustom_03_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.38/webcustom_05_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.4/webcustom_15_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.40/webcustom_01_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.42/webcustom_02_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.44/webcustom_13_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.47/webcustom_10_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.73/webcustom_12_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.85/webcustom_00_t_championships_crest_detail.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/prod/NDDZ_prod_cb3.021316.3_20260420/NDDZ_0.0.0_20260420_step1/bili/10.214.104.92/webcustom_06_t_championships_crest_detail.sql"
+  ],
+  "rollback_files": [],
+  "generated_at": "2026-04-20 15:46:40",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/sql_source/cb3.021316.3.sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/cb3.021316.3.sql",
+  "zip_path": null,
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/prod",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/prod/cb3.021316.3"
+}

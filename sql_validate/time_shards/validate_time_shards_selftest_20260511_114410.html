@@ -1,0 +1,470 @@
+
+    <html>
+      <body style="font-family:Arial,'Microsoft YaHei',sans-serif;font-size:14px;color:#1f2937;">
+        <h2 style="color:#DC2626;margin-bottom:8px;">时间分表验证异常</h2>
+        <div style="margin-bottom:16px;line-height:1.8;">
+          <div><b>环境</b>：selftest</div>
+          <div><b>总任务数</b>：33</div>
+          <div><b>异常任务数</b>：<span style="color:#DC2626;font-weight:700;">32</span></div>
+          <div><b>precreate_days</b>：4</div>
+          <div><b>precreate_months</b>：2</div>
+          <div><b>retain_days</b>：4</div>
+          <div><b>retain_months</b>：3</div>
+          <div><b>日志文件</b>：/root/scripts/sharding_sql/log/validate_time_shards_20260511.log</div>
+          <div><b>Markdown报告</b>：/root/scripts/sharding_sql/sql_validate/time_shards/validate_time_shards_selftest_20260511_114410.md</div>
+          <div><b>CSV报告</b>：/root/scripts/sharding_sql/sql_validate/time_shards/validate_time_shards_selftest_20260511_114410.csv</div>
+          <div><b>HTML报告</b>：/root/scripts/sharding_sql/sql_validate/time_shards/validate_time_shards_selftest_20260511_114410.html</div>
+        </div>
+        
+    <table style="border-collapse:collapse;width:100%;font-family:Arial,'Microsoft YaHei',sans-serif;font-size:13px;">
+      <thead>
+        <tr style="background:#f5f7fa;">
+          <th style="border:1px solid #dcdfe6;padding:8px;">环境</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">状态</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">逻辑表</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">模式</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">最旧(实际/要求)</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">最新(实际/要求)</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">空洞</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">分库</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">分表</th>
+          <th style="border:1px solid #dcdfe6;padding:8px;">prekeep</th>
+        </tr>
+      </thead>
+      <tbody>
+    
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">activitycenter.t_activities_user_record</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1024</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">commoditycenter.t_commodity_order</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">commoditycenter.t_commodity_order_item</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">commoditycenter_00.t_commodity_limit_month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">commoditycenter_00.t_commodity_log_daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260304 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">marketcenter.t_global_personal_relation</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">512</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">marketcenter.t_personal_attachments</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">512</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">marketcenter.t_personal_game_message</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">512</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">pay_order_center.t_commodity_order</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">32</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">pay_order_center.t_commodity_order_item</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">32</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">pay_order_center_00.t_commodity_limit_month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">pay_order_center_00.t_commodity_log_daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260304 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">paymentcenter.t_recharge_order_record</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">paymentcenter_00.t_pay_order_limit_daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">prop_extension.t_order</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">prop_extension.t_order_item</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">prop_extension.t_order_repair</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">shopcenter.t_shop_limit_log_daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">shopcenter.t_shop_limit_log_month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">256</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">shopcenter.t_shop_order</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">32</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">shopcenter.t_user_recommend_gift</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202601 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">shopcenter.t_user_recommend_gift_item</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202601 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">shopcenter.t_user_recommend_gift_voucher</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202601 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">taskcenterdb.t_user_task_progress</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month2_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1024</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">usergamehalldb_00.t_hall_online_user</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">usertreasuredb_00.t_room_online_user</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">webcustom.t_championships_crest_detail</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">daily_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">20260311 / 20260508</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">20260422 / 20260515</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">webcustom.t_championships_detail</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">webcustom.t_fengyun_rankdetail</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">webcustom.t_fengyun_theatercommand</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">webcustom.t_usertopngame_detail</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month_userid</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">16</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">128</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#fef2f2;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">异常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">webcustom_00.t_user_first_recharge_reward</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#DC2626;font-weight:700;">202606 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+            <tr style="background:#f0fdf4;">
+              <td style="border:1px solid #dcdfe6;padding:8px;">selftest</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">正常</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">paymentcenter_00.t_pay_order_limit_month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">month</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202602 / 202603</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">202706 / 202607</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;color:#16A34A;font-weight:700;">无</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;">1</td>
+              <td style="border:1px solid #dcdfe6;padding:8px;"></td>
+            </tr>
+            
+      </tbody>
+    </table>
+    
+      </body>
+    </html>
+    

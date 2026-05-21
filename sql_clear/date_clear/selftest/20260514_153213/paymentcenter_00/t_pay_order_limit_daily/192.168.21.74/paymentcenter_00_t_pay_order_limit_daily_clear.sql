@@ -1,0 +1,10 @@
+-- batch: 20260514153517_aba5cc42
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: paymentcenter_00
+-- table_prefix: t_pay_order_limit_daily
+-- table_mode: daily
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 15:35:17

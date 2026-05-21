@@ -1,0 +1,10 @@
+-- batch: 20260511113403_18f25f67
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: marketcenter_12
+-- table_prefix: t_global_personal_relation
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 30
+-- effective_retain_months: 6
+-- generated_at: 2026-05-11 11:34:05

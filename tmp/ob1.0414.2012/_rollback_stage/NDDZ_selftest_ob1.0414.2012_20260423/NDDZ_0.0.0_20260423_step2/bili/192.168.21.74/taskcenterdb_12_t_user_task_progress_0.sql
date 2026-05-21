@@ -1,0 +1,255 @@
+-- ALTER shard 12 -> taskcenterdb_12.t_user_task_progress_0_12
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_12`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 28 -> taskcenterdb_12.t_user_task_progress_0_28
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_28`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 44 -> taskcenterdb_12.t_user_task_progress_0_44
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_44`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 60 -> taskcenterdb_12.t_user_task_progress_0_60
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_60`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 76 -> taskcenterdb_12.t_user_task_progress_0_76
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_76`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 92 -> taskcenterdb_12.t_user_task_progress_0_92
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_92`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 108 -> taskcenterdb_12.t_user_task_progress_0_108
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_108`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 124 -> taskcenterdb_12.t_user_task_progress_0_124
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_124`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 140 -> taskcenterdb_12.t_user_task_progress_0_140
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_140`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 156 -> taskcenterdb_12.t_user_task_progress_0_156
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_156`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 172 -> taskcenterdb_12.t_user_task_progress_0_172
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_172`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 188 -> taskcenterdb_12.t_user_task_progress_0_188
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_188`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 204 -> taskcenterdb_12.t_user_task_progress_0_204
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_204`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 220 -> taskcenterdb_12.t_user_task_progress_0_220
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_220`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 236 -> taskcenterdb_12.t_user_task_progress_0_236
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_236`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 252 -> taskcenterdb_12.t_user_task_progress_0_252
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_252`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 268 -> taskcenterdb_12.t_user_task_progress_0_268
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_268`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 284 -> taskcenterdb_12.t_user_task_progress_0_284
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_284`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 300 -> taskcenterdb_12.t_user_task_progress_0_300
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_300`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 316 -> taskcenterdb_12.t_user_task_progress_0_316
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_316`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 332 -> taskcenterdb_12.t_user_task_progress_0_332
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_332`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 348 -> taskcenterdb_12.t_user_task_progress_0_348
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_348`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 364 -> taskcenterdb_12.t_user_task_progress_0_364
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_364`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 380 -> taskcenterdb_12.t_user_task_progress_0_380
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_380`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 396 -> taskcenterdb_12.t_user_task_progress_0_396
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_396`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 412 -> taskcenterdb_12.t_user_task_progress_0_412
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_412`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 428 -> taskcenterdb_12.t_user_task_progress_0_428
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_428`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 444 -> taskcenterdb_12.t_user_task_progress_0_444
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_444`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 460 -> taskcenterdb_12.t_user_task_progress_0_460
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_460`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 476 -> taskcenterdb_12.t_user_task_progress_0_476
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_476`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 492 -> taskcenterdb_12.t_user_task_progress_0_492
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_492`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 508 -> taskcenterdb_12.t_user_task_progress_0_508
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_508`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 524 -> taskcenterdb_12.t_user_task_progress_0_524
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_524`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 540 -> taskcenterdb_12.t_user_task_progress_0_540
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_540`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 556 -> taskcenterdb_12.t_user_task_progress_0_556
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_556`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 572 -> taskcenterdb_12.t_user_task_progress_0_572
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_572`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 588 -> taskcenterdb_12.t_user_task_progress_0_588
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_588`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 604 -> taskcenterdb_12.t_user_task_progress_0_604
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_604`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 620 -> taskcenterdb_12.t_user_task_progress_0_620
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_620`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 636 -> taskcenterdb_12.t_user_task_progress_0_636
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_636`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 652 -> taskcenterdb_12.t_user_task_progress_0_652
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_652`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 668 -> taskcenterdb_12.t_user_task_progress_0_668
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_668`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 684 -> taskcenterdb_12.t_user_task_progress_0_684
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_684`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 700 -> taskcenterdb_12.t_user_task_progress_0_700
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_700`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 716 -> taskcenterdb_12.t_user_task_progress_0_716
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_716`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 732 -> taskcenterdb_12.t_user_task_progress_0_732
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_732`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 748 -> taskcenterdb_12.t_user_task_progress_0_748
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_748`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 764 -> taskcenterdb_12.t_user_task_progress_0_764
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_764`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 780 -> taskcenterdb_12.t_user_task_progress_0_780
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_780`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 796 -> taskcenterdb_12.t_user_task_progress_0_796
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_796`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 812 -> taskcenterdb_12.t_user_task_progress_0_812
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_812`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 828 -> taskcenterdb_12.t_user_task_progress_0_828
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_828`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 844 -> taskcenterdb_12.t_user_task_progress_0_844
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_844`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 860 -> taskcenterdb_12.t_user_task_progress_0_860
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_860`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 876 -> taskcenterdb_12.t_user_task_progress_0_876
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_876`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 892 -> taskcenterdb_12.t_user_task_progress_0_892
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_892`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 908 -> taskcenterdb_12.t_user_task_progress_0_908
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_908`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 924 -> taskcenterdb_12.t_user_task_progress_0_924
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_924`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 940 -> taskcenterdb_12.t_user_task_progress_0_940
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_940`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 956 -> taskcenterdb_12.t_user_task_progress_0_956
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_956`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 972 -> taskcenterdb_12.t_user_task_progress_0_972
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_972`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 988 -> taskcenterdb_12.t_user_task_progress_0_988
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_988`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 1004 -> taskcenterdb_12.t_user_task_progress_0_1004
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_1004`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);
+
+-- ALTER shard 1020 -> taskcenterdb_12.t_user_task_progress_0_1020
+ALTER TABLE `taskcenterdb_12`.`t_user_task_progress_0_1020`
+MODIFY COLUMN ActualDoneSteps VARCHAR(1024);

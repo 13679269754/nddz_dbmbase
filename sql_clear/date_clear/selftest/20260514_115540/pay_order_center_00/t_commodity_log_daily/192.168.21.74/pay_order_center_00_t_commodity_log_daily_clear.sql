@@ -1,0 +1,10 @@
+-- batch: 20260514120303_9df2ad4d
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: pay_order_center_00
+-- table_prefix: t_commodity_log_daily
+-- table_mode: daily
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 12:03:03

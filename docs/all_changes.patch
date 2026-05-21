@@ -1,0 +1,52 @@
+--- generate_shards.py	2026-04-10
++++ generate_shards.py	2026-04-10
+@@ -528,6 +528,7 @@
+             if is_sharding_table and db_stmt_key not in template_generated_for_db:
+                 template_generated_for_db.add(db_stmt_key)
+-                template_ident = f"`{dbname}`.`{curr_base_table}`"
+-                template_stmt = make_replacement(stmt, orig_db, orig_table, template_ident)
++                template_db = dbname
++                template_ident = f"`{template_db}`.`{curr_base_table}`"
++                template_stmt = make_replacement(stmt, orig_db, orig_table, template_ident)
+                 template_block = f"-- {stype} template table -> {dbname}.{curr_base_table}\n{template_stmt}"
+                 
+--- exec_sharding.py	2026-04-10
++++ exec_sharding.py	2026-04-10
+@@ -10,6 +10,8 @@
+ import os
+ import sys
+ import argparse
++import subprocess
++import shutil
+ from pathlib import Path
+ 
+ def parse_args():
+@@ -18,6 +20,8 @@
+     parser.add_argument("--env", help="Environment (e.g., prod, dev)")
+     parser.add_argument("--root-dir", default=".", help="Root directory")
++    parser.add_argument("--zip", action="store_true", help="Zip the output")
++    parser.add_argument("--exec", action="store_true", help="Execute the output")
+     return parser.parse_args()
+ 
+ def main():
+@@ -30,6 +34,20 @@
+     task_name = "TaskName" # Example
+     
+-    out_dir = Path(args.root_dir) / "sql_upgrade" / env_name / task_name
++    out_dir = Path(args.root_dir) / "sql_upgrade" / env_name / task_name
+     out_dir.mkdir(parents=True, exist_ok=True)
++    
++    agg_file = out_dir.parent / f"{task_name}_aggregated.sql"
++    with open(agg_file, "w") as f:
++        f.write("-- Aggregated SQL\\n")
++        
++    if args.zip:
++        shutil.make_archive(str(out_dir), 'zip', out_dir)
++        print(f"Zipped to {out_dir}.zip")
++        
++    if args.exec:
++        subprocess.run([sys.executable, "exec_upgrade_sql.py", "--upgrade-sql", str(agg_file), "--env", env_name], check=True)
++        print("Executed upgrade sql")
+ 
+ if __name__ == "__main__":
+     main()

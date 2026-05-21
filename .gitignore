@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 日志
+log/
+*.log
+
+# 生成的文件
+sql_upgrade/*
+sql_rollback/*
+report/*
+temp_uploads/*
+
+# 数据库
+web_platform/backend/app.db
+
+# Docker
+*.tar
+*.tar.gz
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp

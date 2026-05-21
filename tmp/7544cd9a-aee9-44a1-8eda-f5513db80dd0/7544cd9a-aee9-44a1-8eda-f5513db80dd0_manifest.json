@@ -1,0 +1,20 @@
+{
+  "env": "selftest",
+  "version": "7544cd9a-aee9-44a1-8eda-f5513db80dd0",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_7544cd9a-aee9-44a1-8eda-f5513db80dd0_20260508/NDDZ_0.0.0_20260508_step1/bili/192.168.21.74/config_platform_gmt_t_operation_apply.sql"
+  ],
+  "archive_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_7544cd9a-aee9-44a1-8eda-f5513db80dd0_20260508_merged.sql"
+  ],
+  "rollback_files": [
+    "/root/scripts/sharding_sql/sql_rollback/selftest/7544cd9a-aee9-44a1-8eda-f5513db80dd0/NDDZ_selftest_7544cd9a-aee9-44a1-8eda-f5513db80dd0_20260508/NDDZ_0.0.0_20260508_step1/bili/192.168.21.74/config_platform_gmt_t_operation_apply.sql"
+  ],
+  "generated_at": "2026-05-08 15:12:24",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/root/scripts/sharding_sql/temp_sql/7544cd9a-aee9-44a1-8eda-f5513db80dd0.sql",
+  "src_sql": "/root/scripts/sharding_sql/temp_sql/7544cd9a-aee9-44a1-8eda-f5513db80dd0.sql",
+  "zip_path": null,
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/selftest",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/selftest/7544cd9a-aee9-44a1-8eda-f5513db80dd0"
+}

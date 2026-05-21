@@ -1,0 +1,1 @@
+-- ROLLBACK NOT GENERATED: delete from  `config_platform`.`t_hero_status_plan`;

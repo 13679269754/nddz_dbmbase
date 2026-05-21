@@ -1,0 +1,3941 @@
+task_type: clear
+env: selftest
+generated_at: 2026-05-11 14:46:32
+task_total: 393
+task_ok: 229
+task_failed: 164
+created_count: 0
+cleared_count: 86021
+skip_count: 0
+fail_count: 2564
+
+details:
+1. target=activitycenter_01.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_01/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135116_bb9bfaaf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+2. target=activitycenter_00.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_00/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135116_189ec244
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+3. target=activitycenter_05.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_05/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135116_315df51b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+4. target=activitycenter_02.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_02/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135116_11c75b60
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+5. target=activitycenter_04.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_04/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135116_1757e07c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+6. target=activitycenter_03.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_03/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135116_8f31cb98
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+7. target=activitycenter_06.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_06/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135214_964bc848
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+8. target=activitycenter_07.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_07/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135225_6d28e9e9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+9. target=activitycenter_10.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_10/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135238_4bdd848a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+10. target=activitycenter_08.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_08/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135231_1256b678
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+11. target=activitycenter_09.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_09/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135232_64f06df3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+12. target=commoditycenter_00.t_commodity_limit_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_00/t_commodity_limit_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter_00/t_commodity_limit_month/20260511135416_4c2b95a3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1
+   skip_count=0
+   fail_count=0
+
+13. target=commoditycenter_00.t_commodity_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_00/t_commodity_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter_00/t_commodity_log_daily/20260511135417_eaffc6d3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=1
+
+14. target=activitycenter_11.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_11/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135257_fa5dd9c5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+15. target=commoditycenter_00.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_00/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135419_ceb4a506
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+16. target=commoditycenter_00.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_00/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135423_53156d47
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+17. target=commoditycenter_01.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_01/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135425_eb043e01
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+18. target=commoditycenter_01.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_01/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135428_9b7b6cd3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+19. target=commoditycenter_02.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_02/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135429_3a8e9c83
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+20. target=commoditycenter_02.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_02/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135433_e4f70b86
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+21. target=commoditycenter_03.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_03/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135433_6edbd628
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+22. target=commoditycenter_03.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_03/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135436_a459e0b9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+23. target=commoditycenter_04.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_04/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135438_d7b10004
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+24. target=commoditycenter_04.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_04/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135441_389a881c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+25. target=commoditycenter_05.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_05/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135442_903f56a2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+26. target=commoditycenter_05.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_05/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135445_db65f58a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+27. target=commoditycenter_06.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_06/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135447_19226ff4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+28. target=commoditycenter_06.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_06/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135450_44230a9a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+29. target=commoditycenter_07.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_07/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135452_c1205c30
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+30. target=commoditycenter_08.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_08/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135457_a9c10ba3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+31. target=commoditycenter_07.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_07/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135456_65c07d73
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+32. target=commoditycenter_08.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_08/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135502_fe8b47b0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+33. target=commoditycenter_09.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_09/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135502_5f82a8a2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+34. target=activitycenter_12.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_12/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135354_c3fb948d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+35. target=commoditycenter_09.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_09/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135506_535831a0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+36. target=commoditycenter_10.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_10/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135507_a48fbee6
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+37. target=commoditycenter_11.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_11/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135511_0fd8bec1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+38. target=commoditycenter_10.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_10/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135510_3f5b178c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+39. target=commoditycenter_11.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_11/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135513_c14dc2b7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+40. target=commoditycenter_12.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_12/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135516_90dc9ec2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+41. target=commoditycenter_12.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_12/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135518_10bf8c33
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+42. target=activitycenter_13.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_13/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135354_74dccbed
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+43. target=activitycenter_14.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_14/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135403_d20a7bda
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+44. target=commoditycenter_13.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_13/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135521_8f4b0efc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+45. target=commoditycenter_13.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_13/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135523_aef92a73
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+46. target=commoditycenter_15.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_15/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135526_ab917cb3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+47. target=commoditycenter_14.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_14/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135525_be078636
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+48. target=commoditycenter_14.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_14/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order/20260511135525_a7cdc18a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+49. target=commoditycenter_15.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/commoditycenter_15/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/commoditycenter/t_commodity_order_item/20260511135527_79185ac7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+50. target=activitycenter_15.t_activities_user_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/activitycenter_15/t_activities_user_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/activitycenter/t_activities_user_record/20260511135411_ed478993
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+51. target=marketcenter_00.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_00/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135530_3683382a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+52. target=marketcenter_01.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_01/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135532_4ae6751d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+53. target=marketcenter_00.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_00/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135529_24acf296
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+54. target=marketcenter_00.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_00/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135531_3d8d68b2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+55. target=marketcenter_01.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_01/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135544_cc25e7ef
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+56. target=marketcenter_01.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_01/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135533_c64f9d3a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+57. target=marketcenter_02.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_02/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135633_c76fe587
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+58. target=marketcenter_02.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_02/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135625_14e2380e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+59. target=marketcenter_02.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_02/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135635_424f28b7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+60. target=marketcenter_03.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_03/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135644_d546725f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+61. target=marketcenter_03.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_03/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135635_311f0d64
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+62. target=marketcenter_03.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_03/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135645_b896fcf7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+63. target=marketcenter_04.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_04/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135749_1109fe42
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+64. target=marketcenter_04.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_04/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135742_88d074c8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+65. target=marketcenter_04.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_04/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135745_156032a1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+66. target=marketcenter_05.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_05/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135758_fc9cdacc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+67. target=marketcenter_05.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_05/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135812_77156d94
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+68. target=marketcenter_05.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_05/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135754_17cb924b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+69. target=marketcenter_06.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_06/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135902_e84b1214
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+70. target=marketcenter_06.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_06/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135911_c9ffe24d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+71. target=marketcenter_07.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_07/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511135915_00b2f8d8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+72. target=marketcenter_06.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_06/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135909_7a1aa898
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+73. target=marketcenter_07.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_07/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511135922_965dbc05
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+74. target=marketcenter_07.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_07/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511135916_74b8c8fc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+75. target=marketcenter_09.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_09/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140047_b8edd2b8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+76. target=marketcenter_08.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_08/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140039_56126d7f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+77. target=marketcenter_08.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_08/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140043_a318d845
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+78. target=marketcenter_08.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_08/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140030_f6f71df2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+79. target=marketcenter_09.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_09/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140049_13bef13c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+80. target=marketcenter_09.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_09/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140109_512d51cc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+81. target=marketcenter_10.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_10/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140223_77fb0372
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+82. target=marketcenter_10.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_10/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140224_6a293c2a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+83. target=marketcenter_10.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_10/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140237_37432aca
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+84. target=marketcenter_11.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_11/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140237_b01eb369
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+85. target=marketcenter_11.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_11/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140250_3323ddaf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+86. target=marketcenter_11.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_11/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140304_43c1c538
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+87. target=marketcenter_12.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_12/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140409_fd75952b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+88. target=marketcenter_12.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_12/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140423_58c92b81
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+89. target=marketcenter_12.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_12/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140419_182106aa
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+90. target=marketcenter_13.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_13/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140435_c230cd8b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+91. target=marketcenter_13.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_13/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140445_2a9777ee
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+92. target=marketcenter_13.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_13/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140449_0066a9e7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+93. target=marketcenter_14.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_14/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140554_fe9e802a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+94. target=pay_order_center_00.t_commodity_limit_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_00/t_commodity_limit_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center_00/t_commodity_limit_month/20260511140728_5cc69628
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1
+   skip_count=0
+   fail_count=0
+
+95. target=pay_order_center_00.t_commodity_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_00/t_commodity_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center_00/t_commodity_log_daily/20260511140732_ed794d41
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=1
+
+96. target=pay_order_center_00.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_00/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140737_f2dd42c8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+97. target=marketcenter_14.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_14/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140613_91f61743
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+98. target=marketcenter_14.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_14/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140605_e58e6603
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+99. target=marketcenter_15.t_global_personal_relation
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_15/t_global_personal_relation
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_global_personal_relation/20260511140613_740aa684
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+100. target=pay_order_center_00.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_00/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140744_fd36241f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+101. target=pay_order_center_01.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_01/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140748_24a7523a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+102. target=pay_order_center_02.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_02/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140752_92d64564
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+103. target=pay_order_center_02.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_02/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140756_b81e3fca
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+104. target=pay_order_center_01.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_01/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140752_34f09029
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+105. target=pay_order_center_03.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_03/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140756_b10757c5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+106. target=pay_order_center_04.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_04/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140803_cd467a12
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+107. target=pay_order_center_03.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_03/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140801_988d5a7e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+108. target=pay_order_center_05.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_05/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140806_91a8ab7b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+109. target=pay_order_center_04.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_04/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140803_5ef6570f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+110. target=marketcenter_15.t_personal_attachments
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_15/t_personal_attachments
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_attachments/20260511140621_69686484
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+111. target=pay_order_center_05.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_05/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140807_aec4b5f6
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+112. target=pay_order_center_06.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_06/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140813_3006d285
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+113. target=pay_order_center_06.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_06/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140813_e0790b76
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+114. target=marketcenter_15.t_personal_game_message
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/marketcenter_15/t_personal_game_message
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/marketcenter/t_personal_game_message/20260511140638_e9ee1af2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=512
+   skip_count=0
+   fail_count=0
+
+115. target=pay_order_center_07.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_07/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140814_1082b9ab
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+116. target=pay_order_center_07.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_07/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140816_8555a402
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+117. target=pay_order_center_08.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_08/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140817_fc6dfddd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+118. target=pay_order_center_08.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_08/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140820_3c90db10
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+119. target=pay_order_center_09.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_09/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140823_bba0edbe
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+120. target=pay_order_center_09.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_09/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140822_51374594
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+121. target=pay_order_center_12.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_12/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140830_65f7e092
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+122. target=pay_order_center_10.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_10/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140825_2825e5c1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+123. target=pay_order_center_10.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_10/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140828_aef553dd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+124. target=pay_order_center_11.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_11/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140829_88276886
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+125. target=pay_order_center_11.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_11/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140827_62f839fc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+126. target=pay_order_center_13.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_13/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140834_bf7aa50f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+127. target=pay_order_center_12.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_12/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140832_e2d7ce74
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+128. target=pay_order_center_14.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_14/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140837_a61163aa
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+129. target=pay_order_center_15.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_15/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140840_edbcf606
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+130. target=pay_order_center_13.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_13/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140835_4fd1ca49
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+131. target=paymentcenter_00.t_pay_order_limit_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_00/t_pay_order_limit_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter_00/t_pay_order_limit_daily/20260511140843_bb296547
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=1
+
+132. target=pay_order_center_15.t_commodity_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_15/t_commodity_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order/20260511140839_ef472623
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+133. target=pay_order_center_14.t_commodity_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/pay_order_center_14/t_commodity_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/pay_order_center/t_commodity_order_item/20260511140839_a1844abf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+134. target=paymentcenter_00.t_pay_order_limit_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_00/t_pay_order_limit_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter_00/t_pay_order_limit_month/20260511140845_575ee4aa
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1
+   skip_count=0
+   fail_count=0
+
+135. target=paymentcenter_03.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_03/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140848_cc482069
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+136. target=paymentcenter_00.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_00/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140845_9c867de3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+137. target=paymentcenter_04.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_04/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140849_e924193e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+138. target=paymentcenter_02.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_02/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140848_5776bdad
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+139. target=paymentcenter_05.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_05/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140849_44c187e1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+140. target=paymentcenter_01.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_01/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140845_d9612527
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+141. target=paymentcenter_06.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_06/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140954_4cc7f1a3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+142. target=paymentcenter_07.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_07/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140957_585bf4df
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+143. target=paymentcenter_08.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_08/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140957_07e572a9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+144. target=paymentcenter_09.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_09/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511140959_4ffd82c9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+145. target=paymentcenter_11.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_11/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511141013_ee610ded
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+146. target=paymentcenter_10.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_10/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511141003_853866df
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+147. target=prop_extension_00.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_00/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141133_8175027d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+148. target=prop_extension_00.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_00/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141136_63fb6893
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+149. target=prop_extension_00.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_00/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141151_42bdf6a4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+150. target=prop_extension_01.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_01/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141155_f202f5d7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+151. target=prop_extension_01.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_01/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141152_ba95d1d9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+152. target=prop_extension_02.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_02/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141205_afc4f934
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+153. target=prop_extension_01.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_01/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141205_00755566
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+154. target=prop_extension_02.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_02/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141214_eac229cc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+155. target=paymentcenter_12.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_12/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511141106_835af09c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+156. target=prop_extension_02.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_02/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141213_102b4d73
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+157. target=paymentcenter_13.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_13/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511141114_7b381ddf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+158. target=prop_extension_03.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_03/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141224_ae8deda5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+159. target=prop_extension_03.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_03/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141227_0e1a939d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+160. target=prop_extension_03.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_03/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141222_00f3209e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+161. target=prop_extension_04.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_04/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141228_d33c46a3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+162. target=prop_extension_04.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_04/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141235_7bc01e52
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+163. target=paymentcenter_14.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_14/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511141118_24941193
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+164. target=prop_extension_04.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_04/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141238_a9c1f5dd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+165. target=prop_extension_05.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_05/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141238_29181210
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+166. target=prop_extension_05.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_05/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141239_f6f0f7d5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+167. target=paymentcenter_15.t_recharge_order_record
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/paymentcenter_15/t_recharge_order_record
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/paymentcenter/t_recharge_order_record/20260511141129_cb779fa3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+168. target=prop_extension_05.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_05/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141244_b7060fb9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+169. target=prop_extension_07.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_07/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141250_31073159
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+170. target=prop_extension_06.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_06/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141248_229eafc5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+171. target=prop_extension_06.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_06/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141247_eee021ae
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+172. target=prop_extension_06.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_06/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141247_83312d5b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+173. target=prop_extension_07.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_07/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141251_68e4b581
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+174. target=prop_extension_08.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_08/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141255_777160ba
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+175. target=prop_extension_07.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_07/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141254_1b8f11d8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+176. target=prop_extension_08.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_08/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141300_63f1e912
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+177. target=prop_extension_09.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_09/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141301_17fe4c57
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+178. target=prop_extension_08.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_08/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141301_1f471573
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+179. target=prop_extension_09.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_09/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141307_3f522dd0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+180. target=prop_extension_09.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_09/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141305_3b2202f9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+181. target=prop_extension_10.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_10/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141313_a04ae8b4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+182. target=prop_extension_10.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_10/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141311_df9abcf9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+183. target=prop_extension_10.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_10/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141310_f8e601f9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+184. target=prop_extension_11.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_11/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141313_cc9489bb
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+185. target=prop_extension_11.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_11/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141316_6b224516
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+186. target=prop_extension_11.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_11/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141320_cb3d4ffe
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+187. target=prop_extension_12.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_12/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141324_deb1cd4c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+188. target=prop_extension_12.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_12/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141328_f4330268
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+189. target=prop_extension_12.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_12/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141327_4edd0be8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+190. target=prop_extension_13.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_13/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141328_18695d4f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+191. target=prop_extension_13.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_13/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141333_a499cb14
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+192. target=prop_extension_13.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_13/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141330_70e2443a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+193. target=prop_extension_14.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_14/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141337_16b9cf09
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+194. target=prop_extension_15.t_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_15/t_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order/20260511141340_f6a85fe6
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+195. target=prop_extension_14.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_14/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141337_eea2d05f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+196. target=prop_extension_14.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_14/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141339_28978832
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+197. target=prop_extension_15.t_order_repair
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_15/t_order_repair
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_repair/20260511141341_4f42ec27
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+198. target=prop_extension_15.t_order_item
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/prop_extension_15/t_order_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/prop_extension/t_order_item/20260511141341_358accc4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+199. target=shopcenter_00.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_00/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141351_acbe67bd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+200. target=shopcenter_00.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_00/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141349_7db8cfab
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+201. target=shopcenter_01.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_01/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141359_587415e1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+202. target=shopcenter_01.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_01/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141412_ed62fb2a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+203. target=shopcenter_01.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_01/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141359_0596e43b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+204. target=shopcenter_00.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_00/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141353_a145a84d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+205. target=shopcenter_00.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_00/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511141353_2124d276
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+206. target=shopcenter_00.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_00/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141349_6e26a79f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+207. target=shopcenter_02.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_02/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141515_a0799aeb
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+208. target=shopcenter_00.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_00/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511141353_449b40c8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+209. target=shopcenter_01.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_01/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141426_38a91180
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+210. target=shopcenter_02.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_02/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141539_3ac503ef
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+211. target=shopcenter_01.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_01/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511141506_3b117460
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+212. target=shopcenter_03.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_03/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141626_0de64143
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+213. target=shopcenter_01.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_01/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511141513_c07bf5a4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+214. target=shopcenter_02.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_02/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141516_cef8d431
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+215. target=shopcenter_03.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_03/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141651_b43fd7a2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+216. target=shopcenter_02.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_02/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511141551_ea5b8c06
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+217. target=shopcenter_02.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_02/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141542_f8ec8b7e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+218. target=shopcenter_02.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_02/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511141553_2e01e1bf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+219. target=shopcenter_04.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_04/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141726_b7078707
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+220. target=shopcenter_04.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_04/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141742_fbcb4164
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+221. target=shopcenter_03.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_03/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141643_cabb5683
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+222. target=shopcenter_03.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_03/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141651_e5d05500
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+223. target=shopcenter_03.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_03/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511141715_2700b976
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+224. target=shopcenter_05.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_05/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141835_9539c915
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+225. target=shopcenter_03.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_03/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511141706_39a3d531
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+226. target=shopcenter_04.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_04/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141739_51c66ff7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+227. target=shopcenter_05.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_05/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141858_82f57b6c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+228. target=shopcenter_04.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_04/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141752_0e15a53a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+229. target=shopcenter_04.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_04/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511141758_48dbc488
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+230. target=shopcenter_04.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_04/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511141816_c8a6b65e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+231. target=shopcenter_06.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_06/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511141931_134b7ded
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+232. target=shopcenter_06.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_06/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511141948_8e3d1dee
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+233. target=shopcenter_05.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_05/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141852_2b87a770
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+234. target=shopcenter_05.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_05/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141905_a74a894d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+235. target=shopcenter_05.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_05/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511141917_1e277774
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+236. target=shopcenter_05.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_05/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511141911_f3858e77
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+237. target=shopcenter_07.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_07/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142036_b04a5436
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+238. target=shopcenter_07.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_07/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142054_24c4aa24
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+239. target=shopcenter_06.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_06/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511141947_ba6b63a4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+240. target=shopcenter_06.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_06/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142017_ff70ead3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+241. target=shopcenter_06.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_06/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511141956_eb66bd06
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+242. target=shopcenter_08.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_08/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142149_c9f712cf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+243. target=shopcenter_07.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_07/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142045_4fe96d2a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+244. target=shopcenter_06.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_06/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142030_3ea6db10
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+245. target=shopcenter_08.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_08/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142211_11ef881c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+246. target=shopcenter_07.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_07/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142124_5ee1f696
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+247. target=shopcenter_07.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_07/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142104_63d51d14
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+248. target=shopcenter_09.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_09/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142254_5c6221f8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+249. target=shopcenter_08.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_08/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142211_944d448a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+250. target=shopcenter_07.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_07/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142147_1508a028
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+251. target=shopcenter_08.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_08/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142206_b1d4017a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+252. target=shopcenter_08.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_08/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142227_2f2a379b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+253. target=shopcenter_09.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_09/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142328_43f95280
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+254. target=shopcenter_10.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_10/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142348_69e97091
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+255. target=shopcenter_08.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_08/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142251_0b5e8bcd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+256. target=shopcenter_10.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_10/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142432_ba078fbf
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+257. target=shopcenter_09.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_09/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142311_9a1fcb69
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+258. target=shopcenter_09.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_09/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142332_d3c016a7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+259. target=shopcenter_09.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_09/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142334_67aa9bd5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+260. target=shopcenter_11.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_11/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142502_0df7d5ea
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+261. target=shopcenter_10.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_10/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142404_9a99fb50
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+262. target=shopcenter_11.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_11/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142537_f3a24562
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+263. target=shopcenter_09.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_09/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142347_26f9f600
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+264. target=shopcenter_10.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_10/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142500_bf0b41ac
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+265. target=shopcenter_10.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_10/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142445_10d14778
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+266. target=shopcenter_10.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_10/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142453_37c41aef
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+267. target=shopcenter_11.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_11/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142522_a8b4c274
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+268. target=shopcenter_12.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_12/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142629_c7191d94
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+269. target=shopcenter_12.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_12/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142639_dfb8f290
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+270. target=shopcenter_11.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_11/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142553_724c7c1f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+271. target=shopcenter_11.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_11/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142547_2bd6a359
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+272. target=shopcenter_13.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_13/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142733_d778230b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+273. target=shopcenter_12.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_12/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142629_df078a2b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+274. target=shopcenter_11.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_11/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142624_3a7a8800
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+275. target=shopcenter_13.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_13/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142803_69b78455
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+276. target=shopcenter_12.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_12/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142645_66bf6c9e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+277. target=shopcenter_12.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_12/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142650_c5fbb0a4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+278. target=shopcenter_14.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_14/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142823_475d442f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+279. target=shopcenter_12.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_12/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142730_b6fba4fa
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+280. target=shopcenter_13.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_13/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142753_a12508ae
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+281. target=shopcenter_14.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_14/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511142918_de3c039c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+282. target=shopcenter_13.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_13/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142819_f6c83b86
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+283. target=shopcenter_13.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_13/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142812_d74f04a9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+284. target=shopcenter_15.t_shop_limit_log_daily
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_15/t_shop_limit_log_daily
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_daily/20260511142950_87c90508
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+285. target=shopcenter_13.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_13/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142804_b7d05260
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+286. target=shopcenter_15.t_shop_order
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_15/t_shop_order
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_order/20260511143012_00dd9506
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+287. target=shopcenter_14.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_14/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511142843_01b31fb7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+288. target=shopcenter_14.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_14/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511142940_c2fa3626
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+289. target=shopcenter_14.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_14/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511142924_9a95c8f5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+290. target=shopcenter_14.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_14/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511142950_603c49c7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+291. target=shopcenter_15.t_shop_limit_log_month
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_15/t_shop_limit_log_month
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_shop_limit_log_month/20260511143010_92e8c44c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+292. target=shopcenter_15.t_user_recommend_gift
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_15/t_user_recommend_gift
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift/20260511143026_94ab5033
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+293. target=shopcenter_15.t_user_recommend_gift_item
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_15/t_user_recommend_gift_item
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_item/20260511143037_71f06730
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+294. target=shopcenter_15.t_user_recommend_gift_voucher
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/shopcenter_15/t_user_recommend_gift_voucher
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/shopcenter/t_user_recommend_gift_voucher/20260511143056_78bb451b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=256
+   skip_count=0
+   fail_count=0
+
+295. target=taskcenterdb_00.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_00/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143106_954484c0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+296. target=taskcenterdb_01.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_01/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143123_c915ed77
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+297. target=taskcenterdb_02.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_02/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143146_e3e3aa5d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+298. target=taskcenterdb_04.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_04/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143239_7ad9054b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+299. target=taskcenterdb_03.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_03/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143229_4ab3006f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+300. target=taskcenterdb_05.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_05/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143320_56b143bd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+301. target=taskcenterdb_06.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_06/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143641_e24fbf54
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+302. target=taskcenterdb_07.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_07/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143702_8231989c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+303. target=taskcenterdb_08.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_08/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143725_63fd501c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+304. target=taskcenterdb_11.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_11/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143904_8035e50e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+305. target=taskcenterdb_10.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_10/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143851_c1086ca1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+306. target=usergamehalldb_00.t_hall_online_user
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/usergamehalldb_00/t_hall_online_user
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/usergamehalldb_00/t_hall_online_user/20260511144506_a78d114f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1
+   skip_count=0
+   fail_count=0
+
+307. target=usertreasuredb_00.t_room_online_user
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/usertreasuredb_00/t_room_online_user
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/usertreasuredb_00/t_room_online_user/20260511144514_3b5b33ce
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=1
+
+308. target=taskcenterdb_09.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_09/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511143847_e0070299
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+309. target=webcustom_00.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_00/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144520_38771d01
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+310. target=webcustom_00.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_00/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144538_6fe4e6b8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+311. target=webcustom_00.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_00/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144536_41e4bc10
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+312. target=taskcenterdb_12.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_12/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511144242_85ab4878
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+313. target=webcustom_00.t_user_first_recharge_reward
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_00/t_user_first_recharge_reward
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom_00/t_user_first_recharge_reward/20260511144558_2e6017a9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1
+   skip_count=0
+   fail_count=0
+
+314. target=taskcenterdb_13.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_13/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511144257_ca4e79cd
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+315. target=taskcenterdb_14.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_14/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511144409_e9046f77
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+316. target=taskcenterdb_15.t_user_task_progress
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/taskcenterdb_15/t_user_task_progress
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/taskcenterdb/t_user_task_progress/20260511144434_8faf6b3e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=1024
+   skip_count=0
+   fail_count=0
+
+317. target=webcustom_00.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_00/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144559_9bce3dc0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+318. target=webcustom_01.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_01/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144600_7f57b50c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+319. target=webcustom_00.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_00/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144559_6c11588e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+320. target=webcustom_01.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_01/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144600_afe9ec41
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+321. target=webcustom_01.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_01/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144601_a2356841
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+322. target=webcustom_01.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_01/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144601_6b392fd0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+323. target=webcustom_02.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_02/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144603_beb97775
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+324. target=webcustom_01.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_01/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144602_346067b2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+325. target=webcustom_02.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_02/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144603_efe41a40
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+326. target=webcustom_02.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_02/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144603_d274f292
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+327. target=webcustom_02.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_02/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144604_7762951d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+328. target=webcustom_03.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_03/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144605_5d6ef8b4
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+329. target=webcustom_02.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_02/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144604_adcd8ff9
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+330. target=webcustom_03.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_03/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144605_7f1a0743
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+331. target=webcustom_03.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_03/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144605_5438b60a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+332. target=webcustom_03.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_03/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144606_c05638e5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+333. target=webcustom_04.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_04/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144607_bbf79298
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+334. target=webcustom_03.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_03/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144606_fa092ccc
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+335. target=webcustom_04.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_04/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144607_b1da7ae3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+336. target=webcustom_05.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_05/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144609_ed26235c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+337. target=webcustom_04.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_04/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144608_90d26c1e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+338. target=webcustom_04.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_04/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144609_6b262477
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+339. target=webcustom_04.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_04/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144608_4f467d96
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+340. target=webcustom_05.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_05/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144609_45ece11a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+341. target=webcustom_05.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_05/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144610_a4660ba3
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+342. target=webcustom_05.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_05/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144610_25b0b9e1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+343. target=webcustom_06.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_06/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144611_0a9296b6
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+344. target=webcustom_05.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_05/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144611_c7fea0df
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+345. target=webcustom_06.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_06/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144611_c030ae0b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+346. target=webcustom_06.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_06/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144611_8ca39ce0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+347. target=webcustom_07.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_07/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144612_6e7bf7c2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+348. target=webcustom_06.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_06/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144612_fc36f8b0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+349. target=webcustom_06.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_06/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144612_81e9fc94
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+350. target=webcustom_07.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_07/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144612_3a559ae6
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+351. target=webcustom_08.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_08/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144613_6b28a997
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+352. target=webcustom_07.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_07/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144612_16a8c75e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+353. target=webcustom_07.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_07/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144613_ff714b5a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+354. target=webcustom_07.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_07/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144613_ee624246
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+355. target=webcustom_08.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_08/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144614_52769d75
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+356. target=webcustom_09.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_09/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144615_9efb496c
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+357. target=webcustom_08.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_08/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144615_c1050bd8
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+358. target=webcustom_08.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_08/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144615_ffa87529
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+359. target=webcustom_08.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_08/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144615_8e828e22
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+360. target=webcustom_09.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_09/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144616_211f619b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+361. target=webcustom_10.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_10/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144618_80712188
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+362. target=webcustom_09.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_09/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144617_9421e132
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+363. target=webcustom_09.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_09/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144618_cc865203
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+364. target=webcustom_09.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_09/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144618_9489a103
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+365. target=webcustom_10.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_10/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144619_ba1c14e7
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+366. target=webcustom_10.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_10/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144619_4a0ba148
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+367. target=webcustom_11.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_11/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144621_1b88e0de
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+368. target=webcustom_10.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_10/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144620_b17980ee
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+369. target=webcustom_10.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_10/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144620_01043dbe
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+370. target=webcustom_11.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_11/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144621_2e8b2dc2
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+371. target=webcustom_12.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_12/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144623_51dc3f28
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+372. target=webcustom_11.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_11/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144622_7c2f735a
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+373. target=webcustom_11.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_11/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144622_8bb9392f
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+374. target=webcustom_11.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_11/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144622_89c594f1
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+375. target=webcustom_12.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_12/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144623_085f7b5e
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+376. target=webcustom_13.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_13/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144624_22694a68
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+377. target=webcustom_12.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_12/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144623_2d554b59
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+378. target=webcustom_12.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_12/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144624_a891d152
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+379. target=webcustom_12.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_12/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144624_e38def96
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+380. target=webcustom_13.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_13/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144624_8904e260
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+381. target=webcustom_13.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_13/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144625_a6ccdfea
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+382. target=webcustom_14.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_14/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144626_8196e177
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+383. target=webcustom_13.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_13/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144626_28c8548d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+384. target=webcustom_13.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_13/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144626_584d93f6
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+385. target=webcustom_14.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_14/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144627_5fc6c500
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+386. target=webcustom_14.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_14/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144627_fb68e961
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+387. target=webcustom_14.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_14/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144628_61a097b5
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+388. target=webcustom_15.t_championships_crest_detail
+   ok=False
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_15/t_championships_crest_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_crest_detail/20260511144629_99a51c3d
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=0
+   skip_count=0
+   fail_count=16
+
+389. target=webcustom_14.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_14/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144628_f79a96a0
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+390. target=webcustom_15.t_fengyun_rankdetail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_15/t_fengyun_rankdetail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_rankdetail/20260511144629_acfa1b77
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+391. target=webcustom_15.t_championships_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_15/t_championships_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_championships_detail/20260511144630_305e5f27
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+392. target=webcustom_15.t_usertopngame_detail
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_15/t_usertopngame_detail
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_usertopngame_detail/20260511144630_84f22e0b
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0
+
+393. target=webcustom_15.t_fengyun_theatercommand
+   ok=True
+   output_path=/root/scripts/sharding_sql/sql_clear/date_clear/selftest/20260511_135115/webcustom_15/t_fengyun_theatercommand
+   rollback_path=/root/scripts/sharding_sql/sql_rollback/date_clear/selftest/webcustom/t_fengyun_theatercommand/20260511144630_c1d70e42
+   log_file=/root/scripts/sharding_sql/log/generate_clear_shards_20260511.log
+   created_count=0
+   cleared_count=128
+   skip_count=0
+   fail_count=0

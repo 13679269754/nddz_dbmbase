@@ -1,0 +1,17 @@
+{
+  "source_env": "selftest",
+  "target_env": "selftest2",
+  "mode": "table",
+  "db_filters": [],
+  "table_filters": [
+    "source_table"
+  ],
+  "plan": {
+    "nddz_dbmbase": {
+      "source_file": "/root/scripts/sharding_sql/config_sync/selftest_to_selftest2/20260511_135026/source_dump/selftest/192.168.21.74/nddz_dbmbase_table.sql",
+      "target_hosts": [
+        "192.168.21.74"
+      ]
+    }
+  }
+}

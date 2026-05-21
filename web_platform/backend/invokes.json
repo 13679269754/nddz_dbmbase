@@ -1,0 +1,91 @@
+[
+  {
+    "value": "generate",
+    "label": "生成分表语句",
+    "desc": "解析源 SQL，输出覆盖全分片的 SQL 包（不连库执行）。适合在发布前预览所有分片的 DDL/DML 内容。加 --exec 则直接到对应环境执行生成的脚本。",
+    "params": ["src_sql_file", "version", "exec", "rollback_sql", "zip", "threads", "force", "debug"],
+    "optional_params": ["src_sql_file", "version"]
+  },
+  {
+    "value": "upgrade",
+    "label": "升级 / 预创建分表",
+    "desc": "预创建时间分片表。如果提供 DDL/DML SQL 文件，则将其执行到所有分片。不加 --exec 时为 Dry-Run 模式，仅输出计划不落库。",
+    "params": ["precreate_days", "precreate_months", "exec", "rollback_sql", "threads", "table_prefix", "exclude_tables", "debug"],
+    "optional_params": ["precreate_days", "precreate_months"]
+  },
+  {
+    "value": "apply",
+    "label": "应用升级包",
+    "desc": "直接将已生成的 zip 升级包应用到目标环境，跳过 SQL 解析步骤，适合离线打包后再上线的场景。zip 包请从本平台「文件管理」模块下载获取后上传。",
+    "params": ["zip_file", "exec", "threads", "force", "debug"]
+  },
+  {
+    "value": "compare",
+    "label": "结构比对与修复",
+    "desc": "将各分片表结构与模板表进行比对，输出 HTML 差异报告及修复 SQL 包，方便发现分片结构漂移。",
+    "params": ["exec", "threads", "table_prefix", "exclude_tables", "debug"]
+  },
+  {
+    "value": "validate",
+    "label": "时间分片连续性校验",
+    "desc": "检查时间分片表（按天/月）是否存在断层，确保每个时间段的分片表都已创建。",
+    "params": ["table_prefix", "debug"]
+  },
+  {
+    "value": "clear",
+    "label": "清理过期时间分表",
+    "desc": "删除超过保留期限的日期分片表。按 retain_days/retain_months 控制保留窗口，不加 --exec 为 Dry-Run。",
+    "params": ["exec", "retain_days", "retain_months", "threads", "table_prefix", "debug"]
+  },
+  {
+    "value": "iteration",
+    "label": "迭代维护（创建+清理）",
+    "desc": "等价于先执行 upgrade（预创建未来分片）再执行 clear（删除过期分片），用于定时维护任务。",
+    "params": ["exec", "precreate_days", "precreate_months", "retain_days", "retain_months", "threads", "debug"]
+  },
+  {
+    "value": "rollback",
+    "label": "一键回滚",
+    "desc": "读取回滚 zip 包并执行，撤销上次升级变更。不加 --exec 时仅预览不执行。回滚包请从本平台「文件管理」模块下载获取后上传。",
+    "params": ["rollback_zip_file", "rollback_dry", "exec", "debug"]
+  },
+
+  {
+    "value": "cleanup",
+    "label": "清档（清空测试数据）",
+    "desc": "清空指定环境各分片表数据，支持 truncate（快速）和 delete（可带条件）两种方式。仅用于测试环境。",
+    "params": ["exec", "cleanup_mode", "threads", "table_prefix", "debug"]
+  },
+  {
+    "value": "meta",
+    "label": "同步元数据",
+    "desc": "将最新分表定义（表结构、分片字段、分片规则）同步到管理库 nddz_dbmbase，供大盘展示使用。",
+    "params": ["exec", "table_prefix", "update_sharding_fields", "delete_missing_meta", "debug"]
+  },
+  {
+    "value": "backup",
+    "label": "备份业务配置",
+    "desc": "通过 mysqldump 备份指定库/表的业务配置数据，支持仅导结构（--no-data）或含数据完整备份。",
+    "params": ["mode", "db", "table", "no_data", "debug"]
+  },
+  {
+    "value": "config_sync",
+    "label": "同步业务配置",
+    "desc": "将当前环境的业务配置（如路由规则、任务配置）推送到目标环境，支持按库/表粒度过滤。",
+    "params": ["target_env", "mode", "db", "table", "no_data", "exec", "debug"]
+  },
+  {
+    "value": "info",
+    "label": "导出大盘信息",
+    "desc": "聚合所有环境的分表概况（版本、分片数、结构一致性等），生成 HTML 报告供全局查阅。",
+    "params": ["threads", "debug"]
+  },
+
+  {
+    "value": "slow_analyze",
+    "label": "慢日志分析",
+    "desc": "从腾讯云拉取目标环境 MySQL 慢查询日志，聚合 Top N 高频慢 SQL，并调用 AI 接口生成优化建议。需在配置管理 → 慢日志配置中开启模块并填写 AI API Key。",
+    "params": ["top_n", "debug"],
+    "optional_params": ["top_n"]
+  }
+]

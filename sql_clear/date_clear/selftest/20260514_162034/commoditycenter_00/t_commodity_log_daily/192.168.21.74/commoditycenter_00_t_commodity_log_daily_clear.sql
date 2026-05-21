@@ -1,0 +1,10 @@
+-- batch: 20260514162056_52268c2f
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: commoditycenter_00
+-- table_prefix: t_commodity_log_daily
+-- table_mode: daily
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 16:20:56

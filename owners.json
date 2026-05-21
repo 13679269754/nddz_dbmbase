@@ -1,0 +1,23 @@
+{
+  "owners": [
+    {
+      "owner_name": "元直",
+      "owner_email": "yuanzhi@fuyuncn.com",
+      "databases": [
+        "paiku"
+      ]
+    },
+    {
+      "owner_name": "志军",
+      "owner_email": "donglixia@fuyuncn.com",
+      "databases": [
+        "config_platform_gmt",
+        "config_platform"
+      ]
+    }
+  ],
+  "default": {
+    "owner_name": "DBA",
+    "owner_email": "shuaigun@fuyuncn.com"
+  }
+}

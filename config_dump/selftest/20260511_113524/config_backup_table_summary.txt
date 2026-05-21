@@ -1,0 +1,12 @@
+env: selftest
+mode: table
+db_filters: []
+table_filters: ['source_table']
+generated_at: 2026-05-11 11:35:26
+host_count: 1
+schema_count: 1
+table_count: 1
+file_count: 1
+
+files:
+- /root/scripts/sharding_sql/config_dump/selftest/20260511_113524/192.168.21.74/nddz_dbmbase_table.sql

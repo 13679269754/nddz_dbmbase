@@ -1,0 +1,10 @@
+-- batch: 20260514175826_3dc92c32
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: taskcenterdb_03
+-- table_prefix: t_user_task_progress
+-- table_mode: month2_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 17:58:26

@@ -1,0 +1,10 @@
+-- batch: 20260511113827_4195d49b
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: shopcenter_08
+-- table_prefix: t_user_recommend_gift
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 30
+-- effective_retain_months: 6
+-- generated_at: 2026-05-11 11:38:27

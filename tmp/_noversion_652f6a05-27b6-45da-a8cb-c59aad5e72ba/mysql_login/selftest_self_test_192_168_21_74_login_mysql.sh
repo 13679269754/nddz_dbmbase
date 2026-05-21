@@ -1,0 +1,1 @@
+mysql -A -h 192.168.21.74 -P 3306 -u nddzroot -p"nddz_pwd" --prompt="(selftest)\u@\h[\d]>" --init-command="select @nddz_env:=\'selftest\',@nddz_hostname:=\'self-test\',@nddz_ip:=\'192.168.21.74\' from dual;"

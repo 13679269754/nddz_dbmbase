@@ -1,0 +1,320 @@
+﻿diff --git a/exec_upgrade_sql.py b/exec_upgrade_sql.py
+new file mode 100644
+index 0000000..e096998
+--- /dev/null
++++ b/exec_upgrade_sql.py
+@@ -0,0 +1,322 @@
++#!/usr/bin/env python3
++# -*- coding: utf-8 -*-
++
++"""
++exec_upgrade_sql.py
++
++SQL 鐗╃悊鎵ц宸ュ叿锛岃礋璐ｏ細
++1. 鏍规嵁 SQL 璇彞涓殑搴撳悕锛岄€氳繃閰嶇疆搴撳疄鏃惰矾鐢卞埌鐗╃悊涓绘満
++2. 寤虹珛杩炴帴骞舵墽琛?SQL 璇彞
++3. 缁熻鎵ц缁撴灉骞跺彂閫侀拤閽夊憡璀?+4. 鐙珛杩愯鎴栦綔涓?exec_sharding.py 鐨勫悗缁楠よ皟鐢?+
++浣跨敤绀轰緥:
++  python3 exec_upgrade_sql.py --upgrade-sql /path/to/sql --env self_test
++"""
++
++import argparse
++import sys
++import os
++import re
++import pymysql
++import json
++import time
++import zipfile
++import shutil
++import tempfile
++from pathlib import Path
++from datetime import datetime
++
++# 瀵煎叆鍏叡缁勪欢
++from shard_date_utils import read_config_file, query_management_db, setup_logger
++from dingtalk_notifier import send_markdown, color_heading
++
++def split_sql_statements(text):
++    """鎻愬彇鏈夋晥鐨?SQL 璇彞"""
++    text = text.replace('\r', '')
++    # 绠€鍗曠殑鎸夊垎鍙峰垏鍒嗭紙涓嶈€冭檻瀛樺偍杩囩▼绛夊鏉傛儏鍐碉紝绗﹀悎鏈」鐩害瀹氾級
++    # 杩囨护鎺夌函娉ㄩ噴琛?+    lines = []
++    for line in text.split('\n'):
++        if line.strip().startswith('--'):
++            continue
++        lines.append(line)
++    
++    content = '\n'.join(lines)
++    return [s.strip() + ';' for s in content.split(';') if s.strip()]
++
++def get_target_info(stmt):
++    """浠?SQL 璇彞涓彁鍙?`db`.`table` 缁撴瀯"""
++    m = re.search(r'(?:FROM|INTO|TABLE|UPDATE|EXISTS|JOIN|DESC|TRUNCATE|DROP)\s+`?([A-Za-z0-9_]+)`?\.`?([A-Za-z0-9_]+)`?', stmt, re.I)
++    if m:
++        return m.group(1), m.group(2)
++    return None, None
++
++def extract_ip_from_path(file_path):
++    """浠庣敓鎴愮殑鐩綍缁撴瀯涓彁鍙?IP 鍦板潃 (e.g. .../bili/192.168.21.74/xxx.sql)"""
++    path_obj = Path(file_path)
++    for part in path_obj.parts:
++        if re.match(r'^\d{1,3}(\.\d{1,3}){3}$', part):
++            return part
++    return None
++
++def fetch_host_by_ip(cfg, env, ip, logger):
++    """鏍规嵁 IP 鍜岀幆澧冿紝浠庨厤缃簱鑾峰彇瀹屾暣鐨勮繛鎺ヤ俊鎭?""
++    sql = "SELECT DBHost, DBPort, DBUser, DBPass, HosTName FROM source_db WHERE DBHost = %s AND DBENV = %s AND IsAvailable = 1 LIMIT 1"
++    rows = query_management_db(cfg, sql, (ip, env), logger)
++    return rows[0] if rows else None
++
++def fetch_host_by_schema(cfg, env, schema_name, logger):
++    """瀹炴椂鏌ヨ閰嶇疆搴撹幏鍙栬矾鐢?""
++    # 鎸夌収浼樺厛绾ф煡鎵剧墿鐞嗗簱瀵瑰簲鐨勫疄渚嬩俊鎭?+    sql_list = [
++        # 1. 鏌ユ壘 source_schema (鍖呭惈鐗╃悊鍒嗗簱)
++        """
++        SELECT d.DBHost, d.DBPort, d.DBUser, d.DBPass, d.HosTName
++        FROM source_schema s
++        INNER JOIN source_db d ON s.DBID = d.DBID
++        WHERE LOWER(s.SchemaName) = %s AND d.DBENV = %s AND d.IsAvailable = 1 AND s.IsAvailable = 1
++        """,
++        # 2. 鏌ユ壘 source_schema_no_sharding (闈炲垎鐗囧簱)
++        """
++        SELECT d.DBHost, d.DBPort, d.DBUser, d.DBPass, d.HosTName
++        FROM source_schema_no_sharding s
++        INNER JOIN source_db d ON s.DBID = d.DBID
++        WHERE LOWER(s.SchemaName) = %s AND d.DBENV = %s AND d.IsAvailable = 1 AND s.IsAvailable = 1
++        """
++    ]
++    
++    for sql in sql_list:
++        rows = query_management_db(cfg, sql, (schema_name.lower(), env), logger)
++        if rows:
++            return rows[0]
++    return None
++
++def execute_on_host(host_info, stmt, logger):
++    """鎵ц SQL 骞跺鐞嗗紓甯?""
++    try:
++        conn = pymysql.connect(
++            host=host_info['DBHost'],
++            port=int(host_info.get('DBPort') or 3306),
++            user=host_info['DBUser'],
++            password=host_info['DBPass'],
++            charset='utf8mb4',
++            autocommit=True,
++            connect_timeout=10
++        )
++        with conn.cursor() as cur:
++            cur.execute(stmt)
++        conn.close()
++        return True, None
++    except Exception as e:
++        err_msg = str(e)
++        logger.error(f"Execution failed on {host_info['DBHost']} for {host_info.get('HosTName')}: {err_msg}")
++        return False, err_msg
++
++def send_notify(cfg, env, sql_file, success_count, fail_count, step_details, logger, duration):
++    """鍙戦€佹墽琛岀粨鏋滈拤閽夊憡璀?""
++    webhook = cfg.get("dingtalk_webhook")
++    if not webhook:
++        return
++
++    status = "鎴愬姛" if fail_count == 0 else "澶辫触"
++    title = f"[{env}] SQL 鎵ц{status}"
++    
++    lines = [
++        color_heading(f"SQL 鎵ц{status}", success=(fail_count == 0)),
++        f"- **鐜**: `{env}`",
++        f"- **鑴氭湰**: `exec_upgrade_sql.py`",
++        f"- **婧愭枃浠?*: `{Path(sql_file).name}`",
++        f"- **鎴愬姛璇彞**: `{success_count}`",
++        f"- **澶辫触璇彞**: `{fail_count}`",
++        f"- **鎬昏€楁椂**: `{duration:.2f}s`",
++        f"- **鎵ц鏃堕棿**: `{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}`",
++        "",
++        "**鎵ц鏄庣粏:**"
++    ]
++    
++    # 閬垮厤閽夐拤娑堟伅杩囬暱锛屾渶澶氬睍绀哄墠 30 鏉?step锛屽鏋滆秴杩囷紝涓旀湁澶辫触锛岀‘淇濆け璐ョ殑鑳介儴鍒嗗睍绀?+    MAX_STEPS = 30
++    if len(step_details) <= MAX_STEPS:
++        display_steps = step_details
++    else:
++        # 鍙栧墠15鏉″拰鏈€鍚?5鏉?+        display_steps = step_details[:15] + ["... (涓棿鐪佺暐) ..."] + step_details[-15:]
++        
++    for step_msg in display_steps:
++        lines.append(step_msg)
++
++    send_markdown(webhook, title, "\n".join(lines), logger=logger)
++
++def process_file_with_ip(cfg, env, sql_file, ip, logger, route_cache, success_count, fail_count, step_details):
++    """褰撴枃浠惰矾寰勪腑鍖呭惈 IP 鏃讹紝鐩存帴鍦ㄨ IP 涓婃墽琛屾暣涓枃浠?""
++    host_info = fetch_host_by_ip(cfg, env, ip, logger)
++    if not host_info:
++        err = f"No route found for IP `{ip}` in env `{env}`"
++        logger.error(err)
++        fail_count += 1
++        step_details.append(f"鉂?step{success_count + fail_count}: [{ip}] 璺敱澶辫触 -> {err}")
++        return success_count, fail_count
++        
++    try:
++        content = Path(sql_file).read_text(encoding='utf-8', errors='ignore')
++        statements = split_sql_statements(content)
++        for stmt in statements:
++            schema, table = get_target_info(stmt)
++            target_desc = schema or "unknown_schema"
++            logger.info(f"Exec on {ip} (via path) -> {target_desc}")
++            ok, err_msg = execute_on_host(host_info, stmt, logger)
++            
++            # 鐢熸垚甯︾渷鐣ュ彿鐨?SQL 棰勮锛屾柟渚胯瘑鍒?+            preview = (stmt.replace('\n', ' ')[:40] + '...') if len(stmt) > 40 else stmt.replace('\n', ' ')
++            step_idx = success_count + fail_count + 1
++            
++            if ok:
++                success_count += 1
++                step_details.append(f"> 鉁?step{step_idx}: [{target_desc}] `{preview}`")
++            else:
++                fail_count += 1
++                step_details.append(f"> 鉂?step{step_idx}: [{target_desc}] `{preview}` -> **{err_msg}**")
++    except Exception as e:
++        logger.error(f"Failed to process file {sql_file}: {e}")
++        fail_count += 1
++        step_details.append(f"> 鉂?step{success_count + fail_count}: [{ip}] Read/Parse failed -> **{e}**")
++    
++    return success_count, fail_count
++
++def process_file_dynamic(cfg, env, sql_file, logger, route_cache, success_count, fail_count, step_details):
++    """鍔ㄦ€佽В鏋?SQL 涓殑 schema 骞舵煡璇㈤厤缃簱鎵ц"""
++    try:
++        content = Path(sql_file).read_text(encoding='utf-8', errors='ignore')
++        statements = split_sql_statements(content)
++        for stmt in statements:
++            schema, table = get_target_info(stmt)
++            if not schema:
++                logger.debug(f"Skip statement (no schema detected): {stmt[:60]}...")
++                continue
++                
++            cache_key = f"{env}:{schema.lower()}"
++            if cache_key in route_cache:
++                host_info = route_cache[cache_key]
++            else:
++                host_info = fetch_host_by_schema(cfg, env, schema, logger)
++                route_cache[cache_key] = host_info
++
++            step_idx = success_count + fail_count + 1
++            preview = (stmt.replace('\n', ' ')[:40] + '...') if len(stmt) > 40 else stmt.replace('\n', ' ')
++
++            if not host_info:
++                err = f"No route found for schema `{schema}` in env `{env}`"
++                logger.error(err)
++                fail_count += 1
++                step_details.append(f"> 鉂?step{step_idx}: [{schema}] 璺敱澶辫触 -> **{err}**")
++                continue
++                
++            logger.info(f"Exec on {host_info['DBHost']} ({host_info.get('HosTName')}) -> {schema}")
++            ok, err_msg = execute_on_host(host_info, stmt, logger)
++            
++            if ok:
++                success_count += 1
++                step_details.append(f"> 鉁?step{step_idx}: [{schema}] `{preview}`")
++            else:
++                fail_count += 1
++                step_details.append(f"> 鉂?step{step_idx}: [{schema}] `{preview}` -> **{err_msg}**")
++    except Exception as e:
++        logger.error(f"Failed to process file {sql_file}: {e}")
++        fail_count += 1
++        step_details.append(f"> 鉂?step{success_count + fail_count}: [{Path(sql_file).name}] Read/Parse failed -> **{e}**")
++        
++    return success_count, fail_count
++
++def main():
++    parser = argparse.ArgumentParser(description="SQL 鐗╃悊鎵ц宸ュ叿")
++    parser.add_argument("--upgrade-sql", required=True, help="寰呮墽琛岀殑 SQL 鏂囦欢/鐩綍/ZIP 鍖呰矾寰?)
++    parser.add_argument("--env", required=True, help="鎵ц鐜鍚?(濡?self_test)")
++    parser.add_argument("--cfg-file", default="db_config.json", help="閰嶇疆鏂囦欢璺緞")
++    parser.add_argument("--debug", action="store_true", help="寮€鍚皟璇曟棩蹇?)
++    
++    # 浠ヤ笅涓哄吋瀹瑰弬鏁?+    parser.add_argument("--root-dir", help="椤圭洰鏍圭洰褰?(鍏煎鍙傛暟)")
++    parser.add_argument("--threads", type=int, help="鎵ц绾跨▼鏁?(鍏煎鍙傛暟)")
++    parser.add_argument("--exec", action="store_true", help="鎵ц鏍囧織 (鍏煎鍙傛暟)")
++    
++    args = parser.parse_args()
++
++    log_dir = Path("./log")
++    log_dir.mkdir(parents=True, exist_ok=True)
++    logger = setup_logger("exec_upgrade_sql", log_dir / "exec_upgrade_sql.log", debug=args.debug)
++
++    start_time = time.time()
++    cfg = read_config_file(args.cfg_file)
++    target_path = Path(args.upgrade_sql).resolve()
++    
++    if not target_path.exists():
++        logger.error(f"Target not found: {target_path}")
++        sys.exit(1)
++
++    logger.info(f"=== Starting SQL Execution: {target_path} (Env: {args.env}) ===")
++    
++    sql_files = []
++    temp_dir = None
++    
++    # 鑷姩瑙ｆ瀽杈撳叆鏄?ZIP / 鐩綍 / 鍗曚釜鏂囦欢
++    if target_path.is_file() and target_path.suffix.lower() == '.zip':
++        temp_dir = tempfile.mkdtemp(prefix="exec_sql_zip_")
++        logger.info(f"Extracting zip to temporary directory: {temp_dir}")
++        try:
++            with zipfile.ZipFile(target_path, 'r') as z:
++                z.extractall(temp_dir)
++            sql_files = list(Path(temp_dir).rglob("*.sql"))
++        except Exception as e:
++            logger.error(f"Failed to extract zip file: {e}")
++            shutil.rmtree(temp_dir, ignore_errors=True)
++            sys.exit(1)
++    elif target_path.is_dir():
++        sql_files = list(target_path.rglob("*.sql"))
++    else:
++        sql_files = [target_path]
++
++    if not sql_files:
++        logger.warning(f"No .sql files found in target {target_path}.")
++        if temp_dir:
++            shutil.rmtree(temp_dir, ignore_errors=True)
++        sys.exit(0)
++        
++    logger.info(f"Found {len(sql_files)} SQL files to process.")
++
++    success_count = 0
++    fail_count = 0
++    step_details = []
++    route_cache = {}
++
++    for sql_file in sql_files:
++        ip_in_path = extract_ip_from_path(sql_file)
++        if ip_in_path:
++            logger.debug(f"File {sql_file.name} mapped to IP {ip_in_path} via path.")
++            success_count, fail_count = process_file_with_ip(
++                cfg, args.env, sql_file, ip_in_path, logger, route_cache, 
++                success_count, fail_count, step_details
++            )
++        else:
++            logger.debug(f"File {sql_file.name} requires dynamic routing via schema.")
++            success_count, fail_count = process_file_dynamic(
++                cfg, args.env, sql_file, logger, route_cache, 
++                success_count, fail_count, step_details
++            )
++
++    # 娓呯悊涓存椂鐩綍
++    if temp_dir:
++        logger.info(f"Cleaning up temporary directory: {temp_dir}")
++        shutil.rmtree(temp_dir, ignore_errors=True)
++
++    duration = time.time() - start_time
++    logger.info(f"=== Execution Summary: success={success_count}, fail={fail_count}, duration={duration:.2f}s ===")
++    
++    send_notify(cfg, args.env, args.upgrade_sql, success_count, fail_count, step_details, logger, duration)
++
++    if fail_count > 0:
++        sys.exit(1)
++    sys.exit(0)
++
++if __name__ == "__main__":
++    main()

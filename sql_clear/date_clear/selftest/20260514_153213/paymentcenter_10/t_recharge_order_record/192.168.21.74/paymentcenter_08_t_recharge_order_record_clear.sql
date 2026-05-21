@@ -1,0 +1,10 @@
+-- batch: 20260514153551_e1672522
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: paymentcenter_08
+-- table_prefix: t_recharge_order_record
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 15:35:51

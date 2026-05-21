@@ -1,0 +1,17 @@
+{
+  "source_env": "self_test",
+  "target_env": "self_test2",
+  "mode": "db",
+  "db_filters": [
+    "config_platform"
+  ],
+  "table_filters": [],
+  "plan": {
+    "config_platform": {
+      "source_file": "/root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_175449/source_dump/self_test/127.0.0.1/config_platform_db.sql",
+      "target_hosts": [
+        "127.0.0.1"
+      ]
+    }
+  }
+}

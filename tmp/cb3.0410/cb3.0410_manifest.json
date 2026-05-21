@@ -1,0 +1,13 @@
+{
+  "env": "self_test",
+  "version": "cb3.0410",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/onedb/cb3.0410.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/self_test/NDDZ_self_test_cb3.0410_20260413/NDDZ_0.0.0_20260413_step1/bili/192.168.21.74/config_platform_svn_sync_record.sql",
+    "/root/scripts/sharding_sql/sql_upgrade/self_test/cb3.0410_aggregated.sql"
+  ],
+  "rollback_files": [],
+  "generated_at": "2026-04-13 16:41:20",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_sql": "/root/scripts/sharding_sql/sql_source/cb3.0410.sql"
+}

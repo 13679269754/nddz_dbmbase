@@ -1,0 +1,27 @@
+-- batch: 20260514120329_298b4604
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: shopcenter_08
+-- table_prefix: t_shop_limit_log_month
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 12:03:29
+
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_104`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_120`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_136`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_152`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_168`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_184`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_200`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_216`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_232`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_24`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_248`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_40`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_56`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_72`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_8`;
+DROP TABLE IF EXISTS `shopcenter_08`.`t_shop_limit_log_month_202603_88`;

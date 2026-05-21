@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Grafana/PMM inspired deep dark theme */
+    --bg-base: #111217;
+    --bg-surface: #181b1f;
+    --bg-surface-hover: #22252b;
+    --border-subtle: #2c3235;
+    
+    --text-primary: #ccccdc;
+    --text-secondary: #8e99a8;
+    --text-bright: #ffffff;
+    
+    /* Engineer accents */
+    --accent-orange: #FF9830;
+    --accent-blue: #3274D9;
+    --accent-green: #73BF69;
+    --accent-red: #F2495C;
+  }
+
+  body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+  }
+}
+
+@layer components {
+  /* Scrollbar styling for engineer feel */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-base); 
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--bg-surface-hover); 
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--border-subtle); 
+  }
+
+  /* Utility components */
+  .panel {
+    @apply bg-surface border border-border rounded-md shadow-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-accent-blue hover:bg-blue-600 text-white font-medium py-2 px-4 rounded transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent-blue focus:ring-opacity-50;
+  }
+  
+  .input-field {
+    @apply bg-base border border-border rounded px-3 py-2 text-text-primary focus:outline-none focus:border-accent-blue transition-colors font-mono text-sm;
+  }
+}

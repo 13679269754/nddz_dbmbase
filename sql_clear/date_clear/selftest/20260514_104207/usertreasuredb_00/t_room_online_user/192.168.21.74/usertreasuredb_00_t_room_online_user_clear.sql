@@ -1,0 +1,54 @@
+-- batch: 20260514105836_7e5eea98
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: usertreasuredb_00
+-- table_prefix: t_room_online_user
+-- table_mode: daily
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 10:58:39
+
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260311`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260312`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260313`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260314`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260315`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260316`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260317`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260318`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260319`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260320`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260321`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260322`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260323`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260324`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260325`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260326`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260327`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260328`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260329`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260330`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260331`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260401`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260402`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260403`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260404`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260405`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260406`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260407`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260408`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260409`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260410`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260411`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260415`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260416`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260417`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260418`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260419`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260420`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260421`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260422`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260508`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260509`;
+DROP TABLE IF EXISTS `usertreasuredb_00`.`t_room_online_user_20260510`;

@@ -1,0 +1,19 @@
+-- batch: 20260511144613_ff714b5a
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: webcustom_06
+-- table_prefix: t_fengyun_theatercommand
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 30
+-- effective_retain_months: 3
+-- generated_at: 2026-05-11 14:46:14
+
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_102`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_118`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_22`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_38`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_54`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_6`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_70`;
+DROP TABLE IF EXISTS `webcustom_06`.`t_fengyun_theatercommand_202602_86`;

@@ -1,0 +1,20 @@
+{
+  "env": "selftest",
+  "version": "tmppm8mquur",
+  "generated_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_tmppm8mquur_20260513/NDDZ_0.0.0_20260513_step1/default_db_t_app_update_config.sql"
+  ],
+  "archive_files": [
+    "/root/scripts/sharding_sql/sql_upgrade/selftest/NDDZ_selftest_tmppm8mquur_20260513_merged.sql"
+  ],
+  "rollback_files": [
+    "/root/scripts/sharding_sql/sql_rollback/selftest/tmppm8mquur/NDDZ_selftest_tmppm8mquur_20260513/NDDZ_0.0.0_20260513_step1/default_db_t_app_update_config.sql"
+  ],
+  "generated_at": "2026-05-13 20:38:25",
+  "root_dir": "/root/scripts/sharding_sql",
+  "src_path": "/tmp/tmppm8mquur.sql",
+  "src_sql": "/tmp/tmppm8mquur.sql",
+  "zip_path": null,
+  "dir_path": "/root/scripts/sharding_sql/sql_upgrade/selftest",
+  "rollback_path": "/root/scripts/sharding_sql/sql_rollback/selftest/tmppm8mquur"
+}

@@ -1,0 +1,19 @@
+source_env: selftest
+target_env: selftest2
+mode: table
+db_filters: []
+table_filters: ['source_table']
+exec: False
+generated_at: 2026-05-11 13:50:31
+source_backup_summary: /root/scripts/sharding_sql/config_sync/selftest_to_selftest2/20260511_135026/source_dump/selftest/config_backup_table_summary.txt
+target_backup_summary: /root/scripts/sharding_sql/config_sync/selftest_to_selftest2/20260511_135026/target_backup/selftest2/config_backup_table_summary.txt
+planned_schema_count: 1
+import_success_count: 0
+import_fail_count: 0
+
+plan:
+- nddz_dbmbase: src=/root/scripts/sharding_sql/config_sync/selftest_to_selftest2/20260511_135026/source_dump/selftest/192.168.21.74/nddz_dbmbase_table.sql targets=['192.168.21.74']
+
+import_ok:
+
+import_fail:

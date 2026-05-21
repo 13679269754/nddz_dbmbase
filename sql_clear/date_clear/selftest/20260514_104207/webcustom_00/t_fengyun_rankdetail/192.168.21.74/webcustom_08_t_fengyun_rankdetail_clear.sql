@@ -1,0 +1,19 @@
+-- batch: 20260514105837_0ddecd38
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: webcustom_08
+-- table_prefix: t_fengyun_rankdetail
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-14 10:58:40
+
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_104`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_120`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_24`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_40`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_56`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_72`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_8`;
+DROP TABLE IF EXISTS `webcustom_08`.`t_fengyun_rankdetail_202602_88`;

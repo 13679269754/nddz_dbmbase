@@ -1,0 +1,32 @@
+{
+  "enabled": true,
+  "ai_api_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "ai_api_key": "sk-dfa6af3fbe254ee6b52729a224b53469",
+  "ai_model": "qwen-long",
+  "top_n": 10,
+  "slow_threshold_ms": 1000,
+  "tencent_secret_id": "AKIDT1VzdDcruqdMxLm4A5nKhuvnY8Zszxjf",
+  "tencent_secret_key": "oSvuwnU6f8TdixHYmtJahblru0d9TbWH",
+  "tencent_envs": [
+    "pre",
+    "prod",
+    "qa",
+    "qa2",
+    "qa3",
+    "release",
+    "sl",
+    "test",
+    "test2",
+    "test3",
+    "ts2",
+    "yc",
+    "dev"
+  ],
+  "meta_db_host": "192.168.21.74",
+  "meta_db_port": 3306,
+  "meta_db_user": "nddzroot",
+  "meta_db_pass": "nddz_pwd",
+  "owners_json_path": "",
+  "slow_log_recent_days": 1,
+  "max_slow_log_file_mb": 50
+}

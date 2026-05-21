@@ -1,0 +1,75 @@
+-- batch: 20260511172529_c74f0c9c
+-- env: selftest2
+-- host: 192.168.21.74
+-- schema: pay_order_center_09
+-- table_prefix: t_commodity_order
+-- table_mode: daily_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 3
+-- generated_at: 2026-05-11 17:25:48
+
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260311_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260311_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260312_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260312_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260313_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260313_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260314_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260314_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260315_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260315_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260316_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260316_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260317_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260317_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260318_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260318_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260319_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260319_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260320_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260320_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260321_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260321_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260322_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260322_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260323_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260323_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260324_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260324_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260325_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260325_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260326_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260326_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260327_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260327_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260328_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260328_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260329_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260329_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260330_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260330_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260331_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260331_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260401_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260401_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260402_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260402_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260403_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260403_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260404_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260404_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260405_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260405_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260406_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260406_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260407_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260407_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260408_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260408_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260409_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260409_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260410_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260410_9`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260411_25`;
+DROP TABLE IF EXISTS `pay_order_center_09`.`t_commodity_order_20260411_9`;

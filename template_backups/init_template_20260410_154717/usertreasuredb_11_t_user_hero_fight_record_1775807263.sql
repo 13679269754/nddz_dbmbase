@@ -1,0 +1,13 @@
+-- Source: usertreasuredb_11.t_user_hero_fight_record
+-- Backup Time: 2026-04-10 15:47:43.050418
+USE `usertreasuredb_11`;
+CREATE TABLE `t_user_hero_fight_record` (
+  `SysId` bigint unsigned NOT NULL AUTO_INCREMENT COMMENT '自增ID',
+  `UserId` bigint NOT NULL COMMENT '用户ID',
+  `HeroId` bigint NOT NULL COMMENT '英雄ID',
+  `PlayCount` bigint NOT NULL DEFAULT '0' COMMENT '总的对局数',
+  `WinCount` bigint NOT NULL DEFAULT '0' COMMENT '赢的对局数',
+  `CreateDate` datetime(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) COMMENT '创建时间',
+  PRIMARY KEY (`SysId`),
+  UNIQUE KEY `uniq_userId_heroId` (`UserId`,`HeroId`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='英雄战绩记录表(分库分表，UserID)';

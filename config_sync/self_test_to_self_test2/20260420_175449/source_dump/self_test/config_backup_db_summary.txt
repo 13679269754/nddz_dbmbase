@@ -1,0 +1,12 @@
+env: self_test
+mode: db
+db_filters: ['config_platform']
+table_filters: []
+generated_at: 2026-04-20 17:54:53
+host_count: 1
+schema_count: 1
+table_count: 0
+file_count: 1
+
+files:
+- /root/scripts/sharding_sql/config_sync/self_test_to_self_test2/20260420_175449/source_dump/self_test/127.0.0.1/config_platform_db.sql

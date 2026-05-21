@@ -1,0 +1,13 @@
+version: '3'
+services:
+  nginx:
+    image: nginx:latest
+    container_name: nddz_nginx
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - /root/scripts/sharding_sql/sql_upgrade:/usr/share/nginx/html/sql_upgrade:ro
+      - /root/scripts/sharding_sql/sql_rollback:/usr/share/nginx/html/sql_rollback:ro
+      - /root/scripts/sharding_sql/report:/usr/share/nginx/html/report:ro
+    restart: always

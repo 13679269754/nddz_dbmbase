@@ -1,0 +1,19 @@
+-- batch: 20260514155856_19b029ad
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: shopcenter_05
+-- table_prefix: t_user_recommend_gift_item
+-- table_mode: month_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 15:58:56
+
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_101`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_117`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_21`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_37`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_5`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_53`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_69`;
+DROP TABLE IF EXISTS `shopcenter_05`.`t_user_recommend_gift_item_202603_85`;

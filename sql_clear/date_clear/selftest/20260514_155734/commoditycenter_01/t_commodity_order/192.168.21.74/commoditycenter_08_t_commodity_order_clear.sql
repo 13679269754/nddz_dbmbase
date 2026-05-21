@@ -1,0 +1,10 @@
+-- batch: 20260514155747_b27409d3
+-- env: selftest
+-- host: 192.168.21.74
+-- schema: commoditycenter_08
+-- table_prefix: t_commodity_order
+-- table_mode: daily_userid
+-- prekeep_count: 0
+-- effective_retain_days: 4
+-- effective_retain_months: 2
+-- generated_at: 2026-05-14 15:57:48
