@@ -3,6 +3,7 @@ from pydantic import BaseModel
 from typing import Optional, List, Any
 from ..core.config import settings
 from ..core.security import require_role
+from ..core.config_loader import get_db_config_path, load_db_config
 import os
 import re
 import json
@@ -10,8 +11,8 @@ import pymysql
 
 router = APIRouter(prefix="/config", tags=["config"])
 
-# Path to the shared db_config.json
-DB_CONFIG_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../db_config.json"))
+# Path to the shared db_config.json (使用统一配置加载模块)
+DB_CONFIG_PATH = get_db_config_path()
 # Path to slow_analyzer_config.json（项目根目录，与 slow_analyze.py 同级）
 # routers/ → app/ → backend/ → web_platform/ → 根目录，共4级
 SLOW_CFG_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../../slow_analyzer_config.json"))
@@ -131,14 +132,8 @@ async def test_connection(req: TestConnectionRequest, _=Depends(require_role("wr
     except Exception as e:
         return {"status": "error", "message": str(e)}
 
-def load_db_config():
-    if os.path.exists(DB_CONFIG_PATH):
-        try:
-            with open(DB_CONFIG_PATH, "r", encoding="utf-8") as f:
-                return json.load(f)
-        except Exception as e:
-            print(f"Error loading db_config.json: {e}")
-    return {}
+# 使用从 config_loader 导入的 load_db_config，保持向后兼容
+# 如果需要自定义错误处理，可以在这里包装
 
 @router.get("/")
 async def get_config():

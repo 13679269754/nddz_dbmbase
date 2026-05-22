@@ -1,3 +1,10 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.venv/
+venv/
+
 # Python
 __pycache__/
 *.pyc
@@ -6,47 +13,65 @@ __pycache__/
 .Python
 *.so
 
-# 日志
+# 运行时日志和临时文件
 log/
 *.log
+compare_out/
+temp_scripts/
+template_backups/
+temp_uploads/
 
-# 生成的文件
-sql_upgrade/*
-sql_rollback/*
-report/*
-temp_uploads/*
+# 生成的 SQL 文件和目录
+sql_upgrade/
+sql_rollback/
+sql_clear/
+sql_meta/
+sql_validate/
+sql_upload/
+sql_source/*.zip
+sql_upgrade_old.tar.gz
 
-# 保留目录结构
-!sql_upgrade/.gitkeep
-!sql_rollback/.gitkeep
-!report/.gitkeep
-!temp_uploads/.gitkeep
+# 报告和输出
+report/
+compare/
 
-# 数据库
+# 测试
+tests/
+remote_dev/
+
+# ADR 和文档（本地保留，不入库）
+ADR/
+
+# 前端构建产物
+web_platform/frontend/dist/
+web_platform/frontend/node_modules/
+
+# 后端 SQLite 数据库（任务历史，自动创建）
 web_platform/backend/app.db
-*.db
+web_platform/backend/*.db
+web_platform/backend/tasks.db
 
-# Node.js
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Docker
-*.tar
-*.tar.gz
+# 敏感配置（含数据库密码）
+db_config.json
+slow_analyzer_config.json
 .env
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# 文件同步辅助目录
+file-sync/
 
-# OS
+# sisyphus 工作目录
+.sisyphus/
+
+# Docker 相关
+docker-compose.override.yml
+
+# 系统文件
 .DS_Store
 Thumbs.db
 
-# Git
-.gitattributes
+# 备份文件
+*.bak
+*.backup
+*~
+*.tar
+*.tar.gz

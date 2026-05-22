@@ -36,9 +36,8 @@ REFRESH_TOKEN_TTL = int(os.environ.get("REFRESH_TOKEN_TTL", 60 * 24 * 7))  # 分
 
 VALID_ROLES = {"read", "write", "exec", "admin"}
 
-_DB_CONFIG_PATH = os.path.abspath(
-    os.path.join(os.path.dirname(__file__), "../../../db_config.json")
-)
+# 使用统一配置加载模块
+from .config_loader import load_db_config
 
 pwd_context = None  # 不再使用 passlib
 bearer      = HTTPBearer(auto_error=True)
@@ -46,8 +45,7 @@ bearer      = HTTPBearer(auto_error=True)
 
 # ── 数据库辅助 ────────────────────────────────────────────────────────────────
 def _get_conn():
-    with open(_DB_CONFIG_PATH) as f:
-        c = json.load(f)
+    c = load_db_config()
     return pymysql.connect(
         host=c["host"],
         port=int(c.get("port", 3306)),

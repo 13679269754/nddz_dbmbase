@@ -21,7 +21,9 @@ sys.path.insert(0, BACKEND_DIR)
 import pymysql
 import bcrypt
 
-DB_CONFIG_PATH = os.path.join(BACKEND_DIR, "db_config.json")
+# 使用项目根目录的 db_config.json（migrations/ → backend/ → web_platform/ → 根目录）
+PROJECT_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "../../.."))
+DB_CONFIG_PATH = os.path.join(PROJECT_ROOT, "db_config.json")
 
 
 def hash_password(plain: str) -> str:

@@ -14,16 +14,11 @@ services:
       - PYTHONUNBUFFERED=1
       - PYTHONIOENCODING=utf-8
     volumes:
-      - ./log:/app/log
-      - ./sql_upgrade:/app/sql_upgrade
-      - ./sql_rollback:/app/sql_rollback
-      - ./report:/app/report
-      - ./temp_uploads:/app/temp_uploads
-      - ./db_config.json:/app/db_config.json:ro
-      - ./slow_analyzer_config.json:/app/slow_analyzer_config.json:ro
+      # 整体挂载项目目录（包含 doc, sql_source, sql_clear, sql_upload, sql_meta, sql_validate 等所有子目录）
+      - .:/root/scripts/sharding_sql
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/"]
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/')"]
       interval: 30s
       timeout: 10s
       retries: 3
@@ -43,7 +38,7 @@ services:
         condition: service_healthy
     restart: unless-stopped
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost/"]
+      test: ["CMD", "wget", "--spider", "-q", "http://127.0.0.1/"]
       interval: 30s
       timeout: 10s
       retries: 3

@@ -7,10 +7,9 @@ import os
 import time
 from datetime import datetime
 from ..core.security import require_role
+from ..core.config_loader import load_db_config
 
 router = APIRouter(prefix='/metadata', tags=['metadata'])
-
-_DB_CONFIG_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../db_config.json"))
 
 # 内存缓存：{key: (value, expire_at)}
 _cache: dict = {}
@@ -44,8 +43,7 @@ def _cache_clear_prefix(prefix: str):
         del _cache[k]
 
 def _load_db_cfg():
-    with open(_DB_CONFIG_PATH) as f:
-        return json.load(f)
+    return load_db_config()
 
 def get_db_conn():
     c = _load_db_cfg()

@@ -34,8 +34,9 @@ except ImportError as e:
 
 VALID_ROLES = {"read", "write", "exec", "admin"}
 
+# 使用项目根目录的 db_config.json（向上3级目录：backend/app/routers/../../../）
 _DB_CONFIG_PATH = os.path.abspath(
-    os.path.join(os.path.dirname(__file__), "db_config.json")
+    os.path.join(os.path.dirname(__file__), "../../../db_config.json")
 )
 
 
